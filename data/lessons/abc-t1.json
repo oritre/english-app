@@ -1,0 +1,535 @@
+{
+ "id": "abc-t1",
+ "unit_id": "abc3",
+ "title_he": "🏅 מבחן ביניים",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "מבחן ביניים: 17 אותיות",
+   "body_he": [
+    "זה מבחן גדול יותר על כל מה שלמדנו עד עכשיו. עוברים מ־90.",
+    "אם לא עוברים בפעם הראשונה, זה בסדר: חוזרים על השיעורים ומנסים שוב."
+   ],
+   "examples": [],
+   "big": "⭐",
+   "say_he": "מבחן ביניים: 17 אותיות זה מבחן גדול יותר על כל מה שלמדנו עד עכשיו. עוברים מ־90. אם לא עוברים בפעם הראשונה, זה בסדר: חוזרים על השיעורים ומנסים שוב.",
+   "id": "abc-t1e1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "a",
+   "options": [
+    {
+     "label": "a",
+     "value": "a"
+    },
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "o",
+     "value": "o"
+    },
+    {
+     "label": "e",
+     "value": "e"
+    }
+   ],
+   "show": "A",
+   "id": "abc-t1e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "s",
+   "options": [
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "a",
+     "value": "a"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "z",
+     "value": "z"
+    }
+   ],
+   "show": "S",
+   "id": "abc-t1e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "c",
+   "options": [
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "e",
+     "value": "e"
+    },
+    {
+     "label": "o",
+     "value": "o"
+    },
+    {
+     "label": "s",
+     "value": "s"
+    }
+   ],
+   "audio": "letter C",
+   "id": "abc-t1e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "E",
+   "options": [
+    {
+     "label": "E",
+     "value": "E"
+    },
+    {
+     "label": "C",
+     "value": "C"
+    },
+    {
+     "label": "O",
+     "value": "O"
+    },
+    {
+     "label": "A",
+     "value": "A"
+    }
+   ],
+   "show": "e",
+   "id": "abc-t1e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "answer": "O",
+   "options": [
+    {
+     "label": "O",
+     "value": "O"
+    },
+    {
+     "label": "A",
+     "value": "A"
+    },
+    {
+     "label": "C",
+     "value": "C"
+    },
+    {
+     "label": "E",
+     "value": "E"
+    }
+   ],
+   "audio": "letter O",
+   "id": "abc-t1e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "t",
+   "options": [
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "i",
+     "value": "i"
+    }
+   ],
+   "show": "T",
+   "id": "abc-t1e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "i",
+   "options": [
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "e",
+     "value": "e"
+    }
+   ],
+   "audio": "letter I",
+   "id": "abc-t1e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "L",
+   "options": [
+    {
+     "label": "L",
+     "value": "L"
+    },
+    {
+     "label": "I",
+     "value": "I"
+    },
+    {
+     "label": "T",
+     "value": "T"
+    },
+    {
+     "label": "F",
+     "value": "F"
+    }
+   ],
+   "show": "l",
+   "id": "abc-t1e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "show": "H",
+   "id": "abc-t1e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "k",
+   "options": [
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "x",
+     "value": "x"
+    }
+   ],
+   "audio": "letter K",
+   "id": "abc-t1e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "audio": "letter N",
+   "id": "abc-t1e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "show": "M",
+   "id": "abc-t1e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "R",
+   "options": [
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    }
+   ],
+   "show": "r",
+   "id": "abc-t1e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "u",
+   "options": [
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "o",
+     "value": "o"
+    }
+   ],
+   "audio": "letter U",
+   "id": "abc-t1e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "B",
+   "id": "abc-t1e16"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "answer": "B",
+   "options": [
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-t1e17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "f",
+   "options": [
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "show": "F",
+   "id": "abc-t1e18"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    }
+   ],
+   "show": "G",
+   "id": "abc-t1e19"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    }
+   ],
+   "audio": "banana",
+   "show": "🍌",
+   "id": "abc-t1e20"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    }
+   ],
+   "audio": "goat",
+   "show": "🐐",
+   "id": "abc-t1e21"
+  }
+ ],
+ "shuffle": true
+}

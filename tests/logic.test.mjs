@@ -39,7 +39,7 @@ test('xp', () => {
 
 test('every lesson is well formed and its answers can be built from its tiles', () => {
   const course = JSON.parse(readFileSync(new URL('../data/course.json', import.meta.url)));
-  const ids = [...course.starter_units, ...course.units].flatMap((u) => (u.bonus ? [...u.lessons, u.bonus] : u.lessons)).concat(course.unseen || []);
+  const ids = [...course.starter_units, ...course.units, ...Object.values(course.tracks || {}).flatMap((t) => t.units)].flatMap((u) => (u.bonus ? [...u.lessons, u.bonus] : u.lessons)).concat(course.unseen || []);
   const think = JSON.parse(readFileSync(new URL('../data/think.json', import.meta.url)));
   const thinkIds = think.courses.flatMap((c) => c.units.flatMap((u) => u.lessons));
   const know = JSON.parse(readFileSync(new URL('../data/know.json', import.meta.url)));
@@ -815,4 +815,49 @@ test('film cut: shots fill the frame, first is wide, no framing twice in a row; 
   assert.equal(on('2026-07-02'), false); // 17 Tammuz
   assert.equal(on('2026-07-24'), false); // 10 Av
   assert.equal(on('2026-07-25'), true);
+});
+
+// ---- focus track (ori, 2026-11-28: Re'i on the letters until mastered) ----
+test('focus track: pass marks, optional known groups, and the letters it covers', async () => {
+  const F = await import('../js/focusLogic.js');
+  const L = await import('../js/learnRules.js');
+  const course = JSON.parse(readFileSync(new URL('../data/course.json', import.meta.url)));
+  const track = course.tracks.abc;
+  const ids = F.trackLessons(track);
+  assert.equal(ids[0], track.diag);
+  // Nothing done: the opening game is current, everything else waits.
+  let st = F.trackStates(track, {});
+  assert.equal(st.current, 'abc-start');
+  assert.equal(st.states['abc-g1'], 'locked');
+  assert.equal(st.complete, false);
+  // A quiz under its pass mark is not passed: it stays current.
+  const best = { 'abc-start': 60, 'abc-g1': 85, 'abc-g2': 80, 'abc-q1': 85 };
+  st = F.trackStates(track, best);
+  assert.equal(st.current, 'abc-q1');
+  // Groups the opening game showed known make their teaching lesson optional, not their quiz.
+  const right = (g) => track.diag_groups[g].map((exercise_id) => ({ lesson_id: track.diag, exercise_id, outcome: 'correct' }));
+  const known = F.knownGroups(track, [...right('g1'), ...right('g2'), { lesson_id: track.diag, exercise_id: track.diag_groups.g2[0], outcome: 'wrong' }]);
+  assert.deepEqual([...known], ['g1']);
+  st = F.trackStates(track, { 'abc-start': 70 }, known);
+  assert.equal(st.states['abc-g1'], 'bonus');
+  assert.equal(st.current, 'abc-g2');
+  // All passed: complete.
+  const all = Object.fromEntries(ids.map((id) => [id, 100]));
+  assert.equal(F.trackStates(track, all).complete, true);
+  assert.equal(F.trackStates(track, { ...all, 'abc-final': 94 }).complete, false);
+  // A test short of its pass mark stays open with XP; from the mark it is a mastered repeat.
+  const prev = { status: 'done', times_done: 2, best_accuracy: 93, mastered_repeats: 1 };
+  assert.equal(L.repeatKind('abc-final', prev, F.passMark(track, 'abc-final')), 'review');
+  assert.equal(L.repeatClosed('abc-final', prev, F.passMark(track, 'abc-final')), false);
+  assert.equal(L.repeatClosed('abc-final', { ...prev, best_accuracy: 96 }, 95), true);
+  // The final test asks every letter, small and capital, and b/d more than once.
+  const final = JSON.parse(readFileSync(new URL('../data/lessons/abc-final.json', import.meta.url)));
+  const asked = new Set(final.exercises.filter((e) => e.type === 'pick').map((e) => String(e.answer).toLowerCase()));
+  for (const l of 'abcdefghijklmnopqrstuvwxyz') assert.ok(asked.has(l), `final test asks ${l}`);
+  assert.ok(final.exercises.filter((e) => e.type === 'pick' && /^[bd]$/i.test(e.answer)).length >= 6);
+  for (const id of ids) {
+    const lesson = JSON.parse(readFileSync(new URL(`../data/lessons/${id}.json`, import.meta.url)));
+    assert.equal(lesson.track, 'abc', id);
+    for (const e of lesson.exercises) assert.ok(!['translate_he_en', 'listen_type', 'type_translate'].includes(e.type), `${id}: no typing`);
+  }
 });

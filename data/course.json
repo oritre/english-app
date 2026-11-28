@@ -122,6 +122,23 @@
   "s3l6": "האותיות j, y, z, x ו־qu",
   "s3l7": "השמות של האותיות",
   "s3l8": "משפטים ראשונים",
+  "abc-start": "משחק פתיחה: אילו אותיות כבר מכירים?",
+  "abc-g1": "a c e o s: האותיות העגולות",
+  "abc-g2": "t i l h k: אותיות עם קו",
+  "abc-q1": "⭐ בוחן קטן",
+  "abc-g3": "n m r u: גשרים והרים",
+  "abc-g4": "b f g: מחבט וכדור",
+  "abc-q2": "⭐ בוחן קטן",
+  "abc-t1": "🏅 מבחן ביניים",
+  "abc-g5": "p j v w",
+  "abc-g6": "d y x z: תוף ומקל",
+  "abc-q3": "⭐ בוחן קטן",
+  "abc-bd1": "b או d? המיטה והידיים",
+  "abc-bd2": "b ו־d בתוך מילים",
+  "abc-pq": "ארבע התאומות: b d p q",
+  "abc-q4": "⭐ בוחן התאומות",
+  "abc-order": "כל האותיות לפי הסדר",
+  "abc-final": "🏆 מבחן האלופים",
   "x1": "אנסין: טיול לילה במדבר",
   "x2": "אנסין: הטלפון והשינה",
   "x3": "אנסין: מאיה והבקבוקים",
@@ -177,6 +194,142 @@
    ]
   }
  ],
+ "tracks": {
+  "abc": {
+   "id": "abc",
+   "title_he": "אלופי האותיות",
+   "icon": "🏆",
+   "about_he": "השלב הבא במסלול: כל 26 האותיות, גדולות וקטנות, בשם ובצליל. ובסוף מבחן אלופים.",
+   "units": [
+    {
+     "id": "abc1",
+     "title_he": "משחק הפתיחה",
+     "title_en": "Start",
+     "lessons": [
+      "abc-start"
+     ]
+    },
+    {
+     "id": "abc2",
+     "title_he": "אותיות עגולות ואותיות גבוהות",
+     "title_en": "a c e o s · t i l h k",
+     "lessons": [
+      "abc-g1",
+      "abc-g2",
+      "abc-q1"
+     ]
+    },
+    {
+     "id": "abc3",
+     "title_he": "גשרים, הרים, ו־b",
+     "title_en": "n m r u · b f g",
+     "lessons": [
+      "abc-g3",
+      "abc-g4",
+      "abc-q2",
+      "abc-t1"
+     ]
+    },
+    {
+     "id": "abc4",
+     "title_he": "האותיות האחרונות, ו־d",
+     "title_en": "p j v w · d y x z",
+     "lessons": [
+      "abc-g5",
+      "abc-g6",
+      "abc-q3"
+     ]
+    },
+    {
+     "id": "abc5",
+     "title_he": "התאומות b d p q",
+     "title_en": "b d p q",
+     "lessons": [
+      "abc-bd1",
+      "abc-bd2",
+      "abc-pq",
+      "abc-q4"
+     ]
+    },
+    {
+     "id": "abc6",
+     "title_he": "אלופי האותיות",
+     "title_en": "A to Z",
+     "lessons": [
+      "abc-order",
+      "abc-final"
+     ]
+    }
+   ],
+   "pass": {
+    "abc-g1": 80,
+    "abc-g2": 80,
+    "abc-q1": 90,
+    "abc-g3": 80,
+    "abc-g4": 80,
+    "abc-q2": 90,
+    "abc-t1": 90,
+    "abc-g5": 80,
+    "abc-g6": 80,
+    "abc-q3": 90,
+    "abc-bd1": 90,
+    "abc-bd2": 90,
+    "abc-pq": 90,
+    "abc-q4": 95,
+    "abc-order": 80,
+    "abc-final": 95
+   },
+   "optional_if": {
+    "abc-g1": "g1",
+    "abc-g2": "g2",
+    "abc-g3": "g3",
+    "abc-g4": "g4",
+    "abc-g5": "g5",
+    "abc-g6": "g6"
+   },
+   "diag": "abc-start",
+   "diag_groups": {
+    "g1": [
+     "abc-starte2",
+     "abc-starte3",
+     "abc-starte4",
+     "abc-starte5"
+    ],
+    "g2": [
+     "abc-starte6",
+     "abc-starte7",
+     "abc-starte8",
+     "abc-starte9"
+    ],
+    "g3": [
+     "abc-starte10",
+     "abc-starte11",
+     "abc-starte12",
+     "abc-starte13"
+    ],
+    "g4": [
+     "abc-starte14",
+     "abc-starte15",
+     "abc-starte16",
+     "abc-starte17"
+    ],
+    "g5": [
+     "abc-starte18",
+     "abc-starte19",
+     "abc-starte20",
+     "abc-starte21"
+    ],
+    "g6": [
+     "abc-starte22",
+     "abc-starte23",
+     "abc-starte24",
+     "abc-starte25",
+     "abc-starte26",
+     "abc-starte27"
+    ]
+   }
+  }
+ },
  "unseen": [
   "x1",
   "x2",

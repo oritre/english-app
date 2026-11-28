@@ -12,6 +12,7 @@ import { courseLevel, skipUnits, requiredLessons, LEVEL_NAMES } from '../thinkLo
 import { goalStrip } from './parent.js';
 import { roundNow } from '../rotation.js';
 import { roundStrip, roundCard } from './round.js';
+import { focusNow, passMark } from '../focus.js';
 
 export function topBar(s, profile, nav) {
   return el('div', { class: 'top-stats' },
@@ -27,8 +28,11 @@ export async function renderPath(root, nav) {
   await settleLeagues();
   const [course, thinkData, know, parasha, done, best, s, profile] = await Promise.all([loadCourse(), loadThink(), loadKnow(), loadParasha(), doneLessonIds(), bestByLesson(), stats(), getProfile()]);
   const prog = await progressByLesson();
+  // A focus track (js/focus.js): until it is passed, the learner sees only English, and in it only the track.
+  const focus = await focusNow(profile).catch(() => null);
+  const focusOn = !!focus?.active;
   // A mastered lesson that was already repeated once is closed (learnRules.repeatClosed).
-  const closed = (id) => repeatClosed(id, prog[id]);
+  const closed = (id) => repeatClosed(id, prog[id], passMark(focus?.track, id));
   // A lesson done with a low score is marked for practice (redoing it earns XP again).
   const weak = (id) => best[id] != null && best[id] < WEAK;
   // Three subjects share the learner, the streak and the weekly coach: English,
@@ -38,12 +42,12 @@ export async function renderPath(root, nav) {
   // and weekly plan on the profile under its own prefix, so they sync.
   // The weekly parasha ("parasha") is a fourth catalog of the same shape.
   const catalogs = { think: thinkData, know, parasha };
-  const subject = ['think', 'know', 'parasha'].includes(profile.subject) && catalogs[profile.subject].courses?.length ? profile.subject : 'english';
+  const subject = !focusOn && ['think', 'know', 'parasha'].includes(profile.subject) && catalogs[profile.subject].courses?.length ? profile.subject : 'english';
   const think = catalogs[subject] || thinkData;
   const courses = think.courses || [];
   const key = (k) => `${subject}_${k}`;
   const openCourse = subject !== 'english' ? courses.find((c) => c.id === profile[key('course')] && courseOpen(c, profile, subject)) : null;
-  const states = subject === 'english' ? lessonStates(course, done, { starter: !!profile.starter })
+  const states = subject === 'english' ? { ...lessonStates(course, done, { starter: !!profile.starter }), ...(focus?.states || {}) }
     : openCourse ? lessonStates(openCourse, done, { skipUnits: subject === 'think' ? skipUnits(openCourse, profile) : 0 }) : {};
   const titles = { ...(course.lesson_titles || {}), ...(thinkData.lesson_titles || {}), ...(know.lesson_titles || {}), ...(parasha.lesson_titles || {}) };
   // The day's round: after 20 minutes in one subject it waits until the others had theirs.
@@ -51,7 +55,7 @@ export async function renderPath(root, nav) {
   const locked = (id) => !!round?.locked.includes(id);
   const setProfile = async (patch) => { Object.assign(profile, patch); await updateProfile(profile); nav('path'); };
   const subjects = [['english', '🔤', 'אנגלית'], ['think', '🧠', 'חשיבה ומדעים'], ['know', '🌍', 'ידע כללי'], ['parasha', '📜', 'פרשת שבוע']]
-    .filter(([id]) => id === 'english' || catalogs[id].courses?.length);
+    .filter(([id]) => id === 'english' || (!focusOn && catalogs[id].courses?.length));
   // Tabs that still hold an unfinished module of this week's personal practice:
   // the kids stayed on the tabs they like and never saw it (review 24.11).
   const coachWaiting = new Set(coachModules(profile).filter((m) => m.exercises?.length && !done.includes(m.id)).map(moduleSubject));
@@ -85,7 +89,9 @@ export async function renderPath(root, nav) {
       const state = states[id];
       const offset = [0, 1, 2, 1, 0, -1, -2, -1][li % 8] * 48;
       const isWeak = state === 'done' && weak(id);
-      const label = isWeak ? '↻' : state === 'done' ? '✓' : state === 'locked' ? '🔒' : state === 'bonus' && kind === 'think' ? '▶' : '★';
+      // A focus-track lesson tried but not passed yet: another round.
+      const again = kind === 'focus' && state === 'current' && best[id] != null;
+      const label = isWeak || again ? '↻' : state === 'done' ? '✓' : state === 'locked' ? '🔒' : state === 'bonus' && kind === 'think' ? '▶' : '★';
       const node = el('button', {
         class: `node ${state}${isWeak ? ' weak' : ''}`, type: 'button', style: `transform: translateX(${offset}px)`,
         disabled: state === 'locked' || (kind !== 'think' && closed(id)), 'aria-label': titles[id] || id,
@@ -96,6 +102,8 @@ export async function renderPath(root, nav) {
         node,
         el('div', { class: 'node-label', style: `transform: translateX(${offset}px)` }, ...mixed(titles[id] || ''),
           isWeak ? el('span', { class: 'weak-chip' }, ' לחזק') : null,
+          again ? el('span', { class: 'weak-chip' }, `עוד סיבוב · עוברים מ־${passMark(focus.track, id)}`) : null,
+          kind === 'focus' && state === 'bonus' ? el('span', { class: 'muted small-l' }, ' · כבר מכירים, אפשר לדלג') : null,
           kind === 'think' && state === 'locked' ? el('span', { class: 'muted small-l' }, ' 🔒') : null));
       if (kind === 'think') rows.set(id, row);
       return row;
@@ -112,8 +120,8 @@ export async function renderPath(root, nav) {
           state === 'locked' ? el('span', { class: 'muted' }, ' (נפתח בסוף היחידה)') : null)));
     }
     return el('section', { class: 'unit' },
-      el('header', { class: `unit-header c${ui % 4} ${starter ? 'starter' : ''}` },
-        el('div', { class: 'unit-kicker' }, starter ? `ABC · שלב ${ui + 1}` : kind === 'think' ? `יחידה ${ui + 1}` : [`יחידה ${ui + 1} · `, en(unit.cefr)]),
+      el('header', { class: `unit-header c${ui % 4} ${starter || kind === 'focus' ? 'starter' : ''}` },
+        el('div', { class: 'unit-kicker' }, kind === 'focus' ? `${focus.track.icon} ${focus.track.title_he} · שלב ${ui + 1}` : starter ? `ABC · שלב ${ui + 1}` : kind === 'think' ? `יחידה ${ui + 1}` : [`יחידה ${ui + 1} · `, en(unit.cefr)]),
         el('h2', {}, unit.title_he),
         kind === 'think' ? el('p', {}, unit.about_he || '') : el('p', {}, en(unit.title_en))),
       el('div', { class: 'nodes' }, nodes));
@@ -124,6 +132,26 @@ export async function renderPath(root, nav) {
   const units = profile.starter ? [...starterUnits, ...mainUnits]
     : [...mainUnits, starterUnits.length ? el('details', { class: 'starter-fold' },
       el('summary', {}, '🔤 אותיות וצלילים: יחידות ABC לתרגול'), starterUnits) : null];
+
+  // The focus track, shown as the next stage of the learner's own path (ori: it should feel like going on, not back).
+  const focusUnits = focus ? focus.track.units.map((u, i) => renderUnit(u, i, false, 'focus')) : [];
+  const focusHero = focus ? (() => {
+    const { track, passed, total, current, complete } = focus;
+    const pct = Math.round((passed / Math.max(1, total)) * 100);
+    return el('section', { class: 'continue-card focus-card', style: '--course: #e0a100' },
+      el('div', { class: 'continue-kicker' }, complete ? '🏆 השלב הושלם!' : passed ? '▶ ממשיכים במסלול שלך' : '✨ השלב הבא במסלול שלך'),
+      el('div', { class: 'continue-main' },
+        el('span', { class: 'continue-icon' }, track.icon),
+        el('div', { class: 'continue-text' },
+          el('h2', {}, complete ? `${track.title_he}: עברת את המבחן!` : track.title_he),
+          el('p', {}, complete ? 'כל 26 האותיות, גדולות וקטנות. כל הכבוד! עכשיו ממשיכים הלאה במסלול.' : track.about_he),
+          !complete && current ? el('p', {}, 'עכשיו: ', el('strong', {}, ...mixed(titles[current] || ''))) : null),
+        el('span', { class: 'continue-ring', style: `--pct: ${pct}` }, el('span', {}, `${passed}/${total}`))),
+      complete ? null : el('div', { class: 'continue-actions' },
+        el('button', { class: 'btn continue-go', type: 'button', onclick: () => nav('lesson', { lessonId: current }) }, passed ? 'המשך' : '▶ מתחילים')));
+  })() : null;
+  const focusDone = focus && !focusOn ? el('details', { class: 'starter-fold' },
+    el('summary', {}, `${focus.track.icon} ${focus.track.title_he}: לחזרה`), focusUnits) : null;
 
   // This week's personal practice, written by the weekly review of the learner's log.
   // English practice stays on the English tab; a module the review tagged (or
@@ -298,20 +326,21 @@ export async function renderPath(root, nav) {
       sheet];
   })() : null;
   // A short pointer to the tabs where personal practice is still waiting.
-  const otherTabs = subjects.filter(([id]) => id !== subject && coachWaiting.has(id) && !locked(id));
+  const otherTabs = focusOn ? [] : subjects.filter(([id]) => id !== subject && coachWaiting.has(id) && !locked(id));
   const elsewhere = otherTabs.length ? el('section', { class: 'coach-card compact coach-elsewhere' },
     el('div', { class: 'coach-kicker' }, '🎯 התרגול האישי שלך מחכה גם כאן'),
     el('div', { class: 'coach-modules' }, otherTabs.map(([id, icon, name]) => el('button', {
       class: 'coach-module', type: 'button', onclick: () => setProfile({ subject: id }),
     }, el('span', { class: 'coach-mod-mark' }, icon), el('span', { class: 'coach-mod-title' }, name))))) : null;
-  const content = locked(subject) ? [roundCard(round, subject, (id) => setProfile({ subject: id }))]
-    : subject !== 'english' ? [coach, elsewhere, catalog, courseView]
-      : [talk, coach, elsewhere, profile.unseen ? unseen : null, units, profile.unseen ? null : unseen, test];
+  const content = focusOn ? [focusHero, ...focusUnits]
+    : locked(subject) ? [roundCard(round, subject, (id) => setProfile({ subject: id }))]
+      : subject !== 'english' ? [coach, elsewhere, catalog, courseView]
+        : [focusDone ? focusHero : null, talk, coach, elsewhere, profile.unseen ? unseen : null, units, profile.unseen ? null : unseen, focusDone, test];
   screenEl = el('div', { class: `screen path subject-${subject}${subject === 'know' || subject === 'parasha' ? ' subject-think' : ''}`, style: openCourse ? `--course: ${openCourse.color}` : null }, topBar(s, profile, nav), switcher, roundStrip(round), ...content, logout,
     el('p', { class: 'app-version' }, `גרסה ${APP_VERSION}`));
   root.replaceChildren(screenEl);
   // The goals a parent set, with how far along they are.
-  goalStrip(profile).then((strip) => { if (strip) screenEl.querySelector('.top-stats')?.after(strip); }).catch(() => {});
+  goalStrip(profile, focusOn ? 'english' : null).then((strip) => { if (strip) screenEl.querySelector('.top-stats')?.after(strip); }).catch(() => {});
   if (openCourse && !locked(subject)) {
     const { next, ids } = progressOf(openCourse);
     selectLesson(next || ids[0]);
@@ -323,6 +352,6 @@ export async function renderPath(root, nav) {
     }
   }
   // Learners on the talk / unseen track start at the top, where those cards are.
-  const current = coach && !coachDone ? coach : subject === 'english' && (talk || profile.unseen) ? null : root.querySelector('.node.current');
+  const current = focusOn ? focusHero : coach && !coachDone ? coach : subject === 'english' && (talk || profile.unseen) ? null : root.querySelector('.node.current');
   if (current) current.scrollIntoView({ block: 'center' });
 }

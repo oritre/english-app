@@ -1,0 +1,455 @@
+{
+ "id": "abc-g4",
+ "unit_id": "abc3",
+ "title_he": "b f g: מחבט וכדור",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "האות b, ועוד שתיים",
+   "body_he": [
+    "בשיעור הזה פוגשים את b. היא אות חשובה מאוד, ויש לה אחות שנראית כמעט כמוה: d. את d נלמד בהמשך, ועכשיו מכירים רק את b, טוב טוב.",
+    "וגם שתי אותיות עם זנב או כובע: f ו־g."
+   ],
+   "examples": [],
+   "big": "B b",
+   "say_he": "בשיעור הזה פוגשים את האות בִּי. מכירים אותה טוב טוב, ואת האחות שלה נלמד בהמשך.",
+   "id": "abc-g4e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות B b",
+   "body_he": [
+    "השם של האות: בִּי.",
+    "הצליל שלה: בּ.",
+    "b קטנה היא כמו B גדולה שאיבדה את הבטן העליונה."
+   ],
+   "examples": [
+    {
+     "en": "ball",
+     "emoji": "⚽",
+     "he": "כדור"
+    },
+    {
+     "en": "bed",
+     "emoji": "🛏️",
+     "he": "מיטה"
+    },
+    {
+     "en": "banana",
+     "emoji": "🍌",
+     "he": "בננה"
+    }
+   ],
+   "big": "B b",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter B"
+    },
+    {
+     "he": "היא נשמעת כמו בּ, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "ball"
+    }
+   ],
+   "id": "abc-g4e2"
+  },
+  {
+   "type": "teach",
+   "title_he": "הטריק של b: מחבט וכדור",
+   "body_he": [
+    "b מתחילה במילה bat, מחבט, ובמילה ball, כדור.",
+    "כותבים b כמו שמשחקים: קודם המחבט, קו ארוך מלמעלה למטה, ואז הכדור, עיגול מימין למטה.",
+    "קודם הקו, אחר כך הבטן: b."
+   ],
+   "examples": [
+    {
+     "en": "bat",
+     "emoji": "🏏",
+     "he": "מחבט"
+    },
+    {
+     "en": "ball",
+     "emoji": "⚽",
+     "he": "כדור"
+    },
+    {
+     "en": "bed",
+     "emoji": "🛏️",
+     "he": "מיטה"
+    }
+   ],
+   "big": "| + o = b",
+   "narration": [
+    {
+     "he": "הטריק של בִּי: קודם המחבט, קו ארוך, ואז הכדור, עיגול למטה מימין. קודם הקו, אחר כך הבטן."
+    },
+    {
+     "en": "bat, ball"
+    }
+   ],
+   "id": "abc-g4e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽",
+   "id": "abc-g4e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "banana",
+   "show": "🍌",
+   "id": "abc-g4e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "B",
+   "id": "abc-g4e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-g4e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "B",
+   "options": [
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    }
+   ],
+   "show": "b",
+   "id": "abc-g4e8"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות F f",
+   "body_he": [
+    "השם של האות: אֶף.",
+    "הצליל שלה: פ (בלי דגש).",
+    "f: קו גבוה עם כובע מעוקל למעלה וקו קטן באמצע."
+   ],
+   "examples": [
+    {
+     "en": "fish",
+     "emoji": "🐟",
+     "he": "דג"
+    },
+    {
+     "en": "fork",
+     "emoji": "🍴",
+     "he": "מזלג"
+    }
+   ],
+   "big": "F f",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter F"
+    },
+    {
+     "he": "היא נשמעת כמו פ (בלי דגש), כמו בהתחלה של המילה"
+    },
+    {
+     "en": "fish"
+    },
+    {
+     "he": "f: קו גבוה עם כובע מעוקל למעלה וקו קטן באמצע."
+    }
+   ],
+   "id": "abc-g4e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "f",
+   "options": [
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    }
+   ],
+   "audio": "fish",
+   "show": "🐟",
+   "id": "abc-g4e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "f",
+   "options": [
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "show": "F",
+   "id": "abc-g4e11"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות G g",
+   "body_he": [
+    "השם של האות: גִ'י.",
+    "הצליל שלה: ג, כמו בהתחלה של goat.",
+    "G גדולה כמו C עם מדף קטן. g קטנה עם זנב למטה.",
+    "g: עיגול עם זנב שיורד למטה ומתעקם. k היא קו ישר עם שתי ידיים."
+   ],
+   "examples": [
+    {
+     "en": "goat",
+     "emoji": "🐐",
+     "he": "עז"
+    },
+    {
+     "en": "gift",
+     "emoji": "🎁",
+     "he": "מתנה"
+    }
+   ],
+   "big": "G g",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter G"
+    },
+    {
+     "he": "היא נשמעת כמו ג, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "goat"
+    },
+    {
+     "he": "g: עיגול עם זנב שיורד למטה ומתעקם. k היא קו ישר עם שתי ידיים."
+    }
+   ],
+   "id": "abc-g4e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "goat",
+   "show": "🐐",
+   "id": "abc-g4e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "letter G",
+   "id": "abc-g4e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    }
+   ],
+   "show": "G",
+   "id": "abc-g4e15"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "B",
+     "b"
+    ],
+    [
+     "F",
+     "f"
+    ],
+    [
+     "G",
+     "g"
+    ]
+   ],
+   "say": {
+    "b": "letter B",
+    "B": "letter B",
+    "f": "letter F",
+    "F": "letter F",
+    "g": "letter G",
+    "G": "letter G"
+   },
+   "id": "abc-g4e16"
+  }
+ ]
+}

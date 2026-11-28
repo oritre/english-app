@@ -1,0 +1,571 @@
+{
+ "id": "abc-g2",
+ "unit_id": "abc2",
+ "title_he": "t i l h k: אותיות עם קו",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "אותיות עם קו גבוה",
+   "body_he": [
+    "עכשיו אותיות שיש להן קו ישר: t, i, l, h, k.",
+    "שימו לב לפרטים הקטנים: נקודה למעלה, פס באמצע, גשר או ידיים. הם מה שמבדיל בין האותיות."
+   ],
+   "examples": [],
+   "big": "t i l h k",
+   "say_he": "עכשיו אותיות שיש להן קו ישר. שימו לב לפרטים הקטנים: נקודה, פס, גשר או ידיים.",
+   "id": "abc-g2e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות T t",
+   "body_he": [
+    "השם של האות: טִי.",
+    "הצליל שלה: ט.",
+    "t: קו עם פס חוצה, כמו עמוד."
+   ],
+   "examples": [
+    {
+     "en": "tree",
+     "emoji": "🌳",
+     "he": "עץ"
+    },
+    {
+     "en": "tent",
+     "emoji": "⛺",
+     "he": "אוהל"
+    }
+   ],
+   "big": "T t",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter T"
+    },
+    {
+     "he": "היא נשמעת כמו ט, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "tree"
+    },
+    {
+     "he": "t: קו עם פס חוצה, כמו עמוד."
+    }
+   ],
+   "id": "abc-g2e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "t",
+   "options": [
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "i",
+     "value": "i"
+    }
+   ],
+   "audio": "tree",
+   "show": "🌳",
+   "id": "abc-g2e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "t",
+   "options": [
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "i",
+     "value": "i"
+    }
+   ],
+   "show": "T",
+   "id": "abc-g2e4"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות I i",
+   "body_he": [
+    "השם של האות: אַיי.",
+    "הצליל שלה: אִ, כמו בהתחלה של insect.",
+    "i: קו קטן עם נקודה מעליו."
+   ],
+   "examples": [
+    {
+     "en": "insect",
+     "emoji": "🐞",
+     "he": "חרק"
+    },
+    {
+     "en": "ink",
+     "emoji": "🖋️",
+     "he": "דיו"
+    }
+   ],
+   "big": "I i",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter I"
+    },
+    {
+     "he": "היא נשמעת כמו אִ, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "insect"
+    },
+    {
+     "he": "i: קו קטן עם נקודה מעליו."
+    }
+   ],
+   "id": "abc-g2e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "i",
+   "options": [
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "e",
+     "value": "e"
+    }
+   ],
+   "audio": "letter I",
+   "id": "abc-g2e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "i",
+   "options": [
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    }
+   ],
+   "show": "I",
+   "id": "abc-g2e7"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות L l",
+   "body_he": [
+    "השם של האות: אֶל.",
+    "הצליל שלה: ל.",
+    "l: רק קו ישר וגבוה. f היא עם כובע מעוקל וקו באמצע."
+   ],
+   "examples": [
+    {
+     "en": "lion",
+     "emoji": "🦁",
+     "he": "אריה"
+    },
+    {
+     "en": "leaf",
+     "emoji": "🍃",
+     "he": "עלה"
+    },
+    {
+     "en": "lemon",
+     "emoji": "🍋",
+     "he": "לימון"
+    }
+   ],
+   "big": "L l",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter L"
+    },
+    {
+     "he": "היא נשמעת כמו ל, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "lion"
+    },
+    {
+     "he": "l: רק קו ישר וגבוה. f היא עם כובע מעוקל וקו באמצע."
+    }
+   ],
+   "id": "abc-g2e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "l",
+   "options": [
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    }
+   ],
+   "audio": "lion",
+   "show": "🦁",
+   "id": "abc-g2e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "L",
+   "options": [
+    {
+     "label": "L",
+     "value": "L"
+    },
+    {
+     "label": "I",
+     "value": "I"
+    },
+    {
+     "label": "T",
+     "value": "T"
+    },
+    {
+     "label": "F",
+     "value": "F"
+    }
+   ],
+   "show": "l",
+   "id": "abc-g2e10"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות H h",
+   "body_he": [
+    "השם של האות: אֵייץ'.",
+    "הצליל שלה: ה.",
+    "H גדולה היא כמו סולם. h קטנה היא כיסא עם גב גבוה.",
+    "h: קו גבוה וגשר אחד. n היא בלי הקו הגבוה, רק גשר."
+   ],
+   "examples": [
+    {
+     "en": "hat",
+     "emoji": "🎩",
+     "he": "כובע"
+    },
+    {
+     "en": "house",
+     "emoji": "🏠",
+     "he": "בית"
+    },
+    {
+     "en": "hand",
+     "emoji": "✋",
+     "he": "יד"
+    }
+   ],
+   "big": "H h",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter H"
+    },
+    {
+     "he": "היא נשמעת כמו ה, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "hat"
+    },
+    {
+     "he": "h: קו גבוה וגשר אחד. n היא בלי הקו הגבוה, רק גשר."
+    }
+   ],
+   "id": "abc-g2e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "audio": "house",
+   "show": "🏠",
+   "id": "abc-g2e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "show": "H",
+   "id": "abc-g2e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "audio": "letter H",
+   "id": "abc-g2e14"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות K k",
+   "body_he": [
+    "השם של האות: קֵיי.",
+    "הצליל שלה: ק.",
+    "k: קו גבוה ושתי ידיים פתוחות. שם האות k הוא קֵיי, והצליל שלה ק."
+   ],
+   "examples": [
+    {
+     "en": "kite",
+     "emoji": "🪁",
+     "he": "עפיפון"
+    },
+    {
+     "en": "key",
+     "emoji": "🔑",
+     "he": "מפתח"
+    }
+   ],
+   "big": "K k",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter K"
+    },
+    {
+     "he": "היא נשמעת כמו ק, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "kite"
+    },
+    {
+     "he": "k: קו גבוה ושתי ידיים פתוחות. שם האות k הוא קֵיי, והצליל שלה ק."
+    }
+   ],
+   "id": "abc-g2e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "k",
+   "options": [
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    }
+   ],
+   "audio": "kite",
+   "show": "🪁",
+   "id": "abc-g2e16"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "k",
+   "options": [
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "x",
+     "value": "x"
+    }
+   ],
+   "audio": "letter K",
+   "id": "abc-g2e17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "K",
+   "options": [
+    {
+     "label": "K",
+     "value": "K"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "X",
+     "value": "X"
+    },
+    {
+     "label": "R",
+     "value": "R"
+    }
+   ],
+   "show": "k",
+   "id": "abc-g2e18"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "T",
+     "t"
+    ],
+    [
+     "I",
+     "i"
+    ],
+    [
+     "L",
+     "l"
+    ],
+    [
+     "H",
+     "h"
+    ],
+    [
+     "K",
+     "k"
+    ]
+   ],
+   "say": {
+    "t": "letter T",
+    "T": "letter T",
+    "i": "letter I",
+    "I": "letter I",
+    "l": "letter L",
+    "L": "letter L",
+    "h": "letter H",
+    "H": "letter H",
+    "k": "letter K",
+    "K": "letter K"
+   },
+   "id": "abc-g2e19"
+  }
+ ]
+}

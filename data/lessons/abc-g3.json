@@ -1,0 +1,495 @@
+{
+ "id": "abc-g3",
+ "unit_id": "abc3",
+ "title_he": "n m r u: גשרים והרים",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "גשרים והרים",
+   "body_he": [
+    "n, m, r ו־u קרובות זו לזו: גשר, שני גשרים, ענף וכוס.",
+    "מי שמתבלבל בין n ל־h, או בין r ל־h, ילמד פה איך לראות את ההבדל."
+   ],
+   "examples": [],
+   "big": "n m r u",
+   "say_he": "בשיעור הזה ארבע אותיות קרובות: גשר, שני גשרים, ענף וכוס. נלמד לראות את ההבדל.",
+   "id": "abc-g3e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות N n",
+   "body_he": [
+    "השם של האות: אֶן.",
+    "הצליל שלה: נ.",
+    "N גדולה עם קו באלכסון. n קטנה גשר אחד.",
+    "n: גשר אחד, נמוך. h היא אותו גשר עם קו גבוה בצד שמאל. m היא שני גשרים."
+   ],
+   "examples": [
+    {
+     "en": "nest",
+     "emoji": "🪺",
+     "he": "קן"
+    },
+    {
+     "en": "nose",
+     "emoji": "👃",
+     "he": "אף"
+    }
+   ],
+   "big": "N n",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter N"
+    },
+    {
+     "he": "היא נשמעת כמו נ, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "nest"
+    },
+    {
+     "he": "n: גשר אחד, נמוך. h היא אותו גשר עם קו גבוה בצד שמאל. m היא שני גשרים."
+    }
+   ],
+   "id": "abc-g3e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    }
+   ],
+   "audio": "nest",
+   "show": "🪺",
+   "id": "abc-g3e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    }
+   ],
+   "show": "N",
+   "id": "abc-g3e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "audio": "letter N",
+   "id": "abc-g3e5"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות M m",
+   "body_he": [
+    "השם של האות: אֶם.",
+    "הצליל שלה: מ.",
+    "m: שני גשרים, כמו שני הרים. n היא רק גשר אחד."
+   ],
+   "examples": [
+    {
+     "en": "moon",
+     "emoji": "🌙",
+     "he": "ירח"
+    },
+    {
+     "en": "milk",
+     "emoji": "🥛",
+     "he": "חלב"
+    }
+   ],
+   "big": "M m",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter M"
+    },
+    {
+     "he": "היא נשמעת כמו מ, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "moon"
+    },
+    {
+     "he": "m: שני גשרים, כמו שני הרים. n היא רק גשר אחד."
+    }
+   ],
+   "id": "abc-g3e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "audio": "moon",
+   "show": "🌙",
+   "id": "abc-g3e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "show": "M",
+   "id": "abc-g3e8"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות R r",
+   "body_he": [
+    "השם של האות: אַר.",
+    "הצליל שלה: ר.",
+    "R גדולה עם בטן ורגל. r קטנה רק קו וענף.",
+    "r: קו קטן וענף שמתחיל לצאת. h היא עם קו גבוה וגשר שלם."
+   ],
+   "examples": [
+    {
+     "en": "rain",
+     "emoji": "🌧️",
+     "he": "גשם"
+    },
+    {
+     "en": "ring",
+     "emoji": "💍",
+     "he": "טבעת"
+    },
+    {
+     "en": "rose",
+     "emoji": "🌹",
+     "he": "ורד"
+    }
+   ],
+   "big": "R r",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter R"
+    },
+    {
+     "he": "היא נשמעת כמו ר, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "rain"
+    },
+    {
+     "he": "r: קו קטן וענף שמתחיל לצאת. h היא עם קו גבוה וגשר שלם."
+    }
+   ],
+   "id": "abc-g3e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "r",
+   "options": [
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    }
+   ],
+   "audio": "rain",
+   "show": "🌧️",
+   "id": "abc-g3e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "r",
+   "options": [
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    }
+   ],
+   "audio": "letter R",
+   "id": "abc-g3e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "R",
+   "options": [
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    }
+   ],
+   "show": "r",
+   "id": "abc-g3e12"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות U u",
+   "body_he": [
+    "השם של האות: יוּ.",
+    "הצליל שלה: אַ קצרה, כמו בהתחלה של up.",
+    "u: כמו כוס פתוחה למעלה, עם קו קטן מימין."
+   ],
+   "examples": [
+    {
+     "en": "umbrella",
+     "emoji": "☂️",
+     "he": "מטרייה"
+    },
+    {
+     "en": "up",
+     "emoji": "⬆️",
+     "he": "למעלה"
+    }
+   ],
+   "big": "U u",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter U"
+    },
+    {
+     "he": "היא נשמעת כמו אַ קצרה, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "umbrella"
+    },
+    {
+     "he": "u: כמו כוס פתוחה למעלה, עם קו קטן מימין."
+    }
+   ],
+   "id": "abc-g3e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "u",
+   "options": [
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "o",
+     "value": "o"
+    },
+    {
+     "label": "a",
+     "value": "a"
+    }
+   ],
+   "audio": "umbrella",
+   "show": "☂️",
+   "id": "abc-g3e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "u",
+   "options": [
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "show": "U",
+   "id": "abc-g3e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "N",
+   "options": [
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "U",
+     "value": "U"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "M",
+     "value": "M"
+    }
+   ],
+   "show": "n",
+   "id": "abc-g3e16"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "N",
+     "n"
+    ],
+    [
+     "M",
+     "m"
+    ],
+    [
+     "R",
+     "r"
+    ],
+    [
+     "U",
+     "u"
+    ]
+   ],
+   "say": {
+    "n": "letter N",
+    "N": "letter N",
+    "m": "letter M",
+    "M": "letter M",
+    "r": "letter R",
+    "R": "letter R",
+    "u": "letter U",
+    "U": "letter U"
+   },
+   "id": "abc-g3e17"
+  }
+ ]
+}

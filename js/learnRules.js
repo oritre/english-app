@@ -10,11 +10,13 @@ export const WATCH_SHARE = 0.85; // share of a video that must really play befor
 
 // What a round of this lesson is, given its progress record (null = never done).
 // Practice rounds (tp-*) are new questions every time, so they always count.
-export function repeatKind(lessonId, prev) {
+// A lesson with a higher pass mark (a focus track's tests, js/focus.js) is only
+// mastered from that mark, so a test passed short of it stays open with XP.
+export function repeatKind(lessonId, prev, passMark = 0) {
   if (String(lessonId).startsWith('tp-')) return 'new';
   if (!prev || prev.status !== 'done' || prev.skipped || !(prev.times_done > 0)) return 'new';
   const best = Number(prev.best_accuracy) || 0;
-  if (best >= MASTERED) return 'mastered';
+  if (best >= Math.max(MASTERED, passMark)) return 'mastered';
   if (best < WEAK) return 'weak';
   return 'review';
 }
@@ -130,4 +132,4 @@ export function masteredRepeats(prev) {
   if (prev.mastered_repeats != null) return prev.mastered_repeats;
   return (prev.times_done || 0) >= 3 ? 1 : 0;
 }
-export const repeatClosed = (lessonId, prev) => repeatKind(lessonId, prev) === 'mastered' && masteredRepeats(prev) >= 1;
+export const repeatClosed = (lessonId, prev, passMark = 0) => repeatKind(lessonId, prev, passMark) === 'mastered' && masteredRepeats(prev) >= 1;

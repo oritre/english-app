@@ -1,7 +1,7 @@
 // App shell is cache-first; course data and the Firebase config are network-first
 // so new lessons (or turning sync on) show up as soon as they're deployed, and
 // still work offline afterwards.
-const CACHE_NAME = 'english-app-v77';
+const CACHE_NAME = 'english-app-v78';
 const ASR_CACHE = 'asr-lib-3.8.1';
 const APP_SHELL = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
@@ -11,7 +11,9 @@ const APP_SHELL = [
   './js/screens/path.js', './js/screens/lesson.js', './js/screens/complete.js',
   './js/screens/profiles.js', './js/screens/placement.js', './js/screens/league.js', './js/screens/report.js', './js/screens/syncSetup.js', './js/screens/settings.js', './js/screens/talk.js',
   './js/exercises/index.js', './js/exercises/choose.js', './js/exercises/wordBank.js',
-  './js/exercises/matchPairs.js', './js/exercises/fillBlank.js', './js/exercises/listenType.js', './js/exercises/listenTranslate.js', './js/exercises/speak.js', './js/exercises/typeTranslate.js', './js/exercises/read.js', './js/exercises/teach.js', './js/exercises/pick.js', './js/exercises/spell.js', './js/exercises/think.js', './js/exercises/story.js', './js/storyLogic.js', './js/media.js', './js/exercises/parasha.js', './js/exercises/parashaPuppets.js', './js/parashaWeek.js', './js/parashaWarm.js', './js/parashaLogic.js', './js/thinkLogic.js', './js/learnRules.js', './js/rotation.js', './js/screens/round.js', './js/thinkPractice.js', './js/activity.js', './js/insights.js', './js/screens/parent.js', './js/screens/videos.js',
+  './js/exercises/matchPairs.js', './js/exercises/fillBlank.js', './js/exercises/listenType.js', './js/exercises/listenTranslate.js', './js/exercises/speak.js', './js/exercises/typeTranslate.js', './js/exercises/read.js', './js/exercises/teach.js', './js/exercises/pick.js', './js/exercises/spell.js', './js/exercises/think.js', './js/exercises/story.js', './js/storyLogic.js', './js/media.js', './js/exercises/parasha.js', './js/exercises/parashaPuppets.js', './js/parashaWeek.js', './js/parashaWarm.js', './js/parashaLogic.js', './js/thinkLogic.js', './js/learnRules.js', './js/rotation.js', './js/focus.js', './js/focusLogic.js', './js/screens/round.js', './js/thinkPractice.js', './js/activity.js', './js/insights.js', './js/screens/parent.js', './js/screens/videos.js',
+  // The letters focus track (js/focus.js) works offline from the first open.
+  './data/lessons/abc-start.json', './data/lessons/abc-g1.json', './data/lessons/abc-g2.json', './data/lessons/abc-q1.json', './data/lessons/abc-g3.json', './data/lessons/abc-g4.json', './data/lessons/abc-q2.json', './data/lessons/abc-t1.json', './data/lessons/abc-g5.json', './data/lessons/abc-g6.json', './data/lessons/abc-q3.json', './data/lessons/abc-bd1.json', './data/lessons/abc-bd2.json', './data/lessons/abc-pq.json', './data/lessons/abc-q4.json', './data/lessons/abc-order.json', './data/lessons/abc-final.json',
   './data/course.json', './data/think.json', './data/know.json', './data/parasha.json', './data/videos.json', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/favicon-32.png', './icons/apple-touch-icon.png', './favicon.ico',
 ];
 

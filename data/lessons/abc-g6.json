@@ -1,0 +1,585 @@
+{
+ "id": "abc-g6",
+ "unit_id": "abc4",
+ "title_he": "d y x z: תוף ומקל",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "האות d, האחות של b",
+   "body_he": [
+    "זוכרים את b? היום פוגשים את האחות שלה, d. הן נראות כמו תמונה במראה, ולכן הרבה ילדים מתבלבלים ביניהן בהתחלה.",
+    "יש טריק שעוזר להבדיל, ותכף נלמד אותו. וגם שלוש אותיות אחרונות: x, y ו־z."
+   ],
+   "examples": [],
+   "big": "D d",
+   "say_he": "היום פוגשים את דִּי, האחות של בִּי. הן נראות כמו תמונה במראה, ויש טריק שעוזר להבדיל ביניהן.",
+   "id": "abc-g6e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות D d",
+   "body_he": [
+    "השם של האות: דִּי.",
+    "הצליל שלה: ד.",
+    "D גדולה ו־d קטנה לא דומות. צריך לזכור: d קטנה, קודם העיגול ואז הקו."
+   ],
+   "examples": [
+    {
+     "en": "dog",
+     "emoji": "🐶",
+     "he": "כלב"
+    },
+    {
+     "en": "duck",
+     "emoji": "🦆",
+     "he": "ברווז"
+    },
+    {
+     "en": "door",
+     "emoji": "🚪",
+     "he": "דלת"
+    }
+   ],
+   "big": "D d",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter D"
+    },
+    {
+     "he": "היא נשמעת כמו ד, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "dog"
+    }
+   ],
+   "id": "abc-g6e2"
+  },
+  {
+   "type": "teach",
+   "title_he": "הטריק של d: תוף ומקל",
+   "body_he": [
+    "d מתחילה במילה drum, תוף.",
+    "כותבים d כמו שמתופפים: קודם התוף, עיגול, ואז המקל, קו ארוך מימין לתוף.",
+    "קודם הבטן, אחר כך הקו: d. ב־b זה הפוך: קודם הקו, אחר כך הבטן."
+   ],
+   "examples": [
+    {
+     "en": "drum",
+     "emoji": "🥁",
+     "he": "תוף"
+    },
+    {
+     "en": "dog",
+     "emoji": "🐶",
+     "he": "כלב"
+    },
+    {
+     "en": "duck",
+     "emoji": "🦆",
+     "he": "ברווז"
+    }
+   ],
+   "big": "o + | = d",
+   "narration": [
+    {
+     "he": "הטריק של דִּי: קודם התוף, עיגול, ואז המקל, קו ארוך מימין. קודם הבטן, אחר כך הקו."
+    },
+    {
+     "en": "drum, dog"
+    }
+   ],
+   "id": "abc-g6e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    }
+   ],
+   "audio": "dog",
+   "show": "🐶",
+   "id": "abc-g6e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "duck",
+   "show": "🦆",
+   "id": "abc-g6e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "D",
+   "id": "abc-g6e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    }
+   ],
+   "audio": "letter D",
+   "id": "abc-g6e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽",
+   "id": "abc-g6e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "D",
+   "options": [
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "Q",
+     "value": "Q"
+    }
+   ],
+   "show": "d",
+   "id": "abc-g6e9"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות Y y",
+   "body_he": [
+    "השם של האות: וַאי.",
+    "הצליל שלה: י, כמו בהתחלה של yellow.",
+    "y: כמו v עם זנב שיורד למטה."
+   ],
+   "examples": [
+    {
+     "en": "yellow",
+     "emoji": "🟡",
+     "he": "צהוב"
+    },
+    {
+     "en": "yo-yo",
+     "emoji": "🪀",
+     "he": "יו־יו"
+    }
+   ],
+   "big": "Y y",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter Y"
+    },
+    {
+     "he": "היא נשמעת כמו י, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "yellow"
+    },
+    {
+     "he": "y: כמו v עם זנב שיורד למטה."
+    }
+   ],
+   "id": "abc-g6e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "y",
+   "options": [
+    {
+     "label": "y",
+     "value": "y"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    }
+   ],
+   "audio": "yellow",
+   "show": "🟡",
+   "id": "abc-g6e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "y",
+   "options": [
+    {
+     "label": "y",
+     "value": "y"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    }
+   ],
+   "show": "Y",
+   "id": "abc-g6e12"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות X x",
+   "body_he": [
+    "השם של האות: אֶקְס.",
+    "הצליל שלה: קס, בדרך כלל בסוף מילה.",
+    "x: שני קווים שנחתכים."
+   ],
+   "examples": [
+    {
+     "en": "box",
+     "emoji": "📦",
+     "he": "קופסה"
+    },
+    {
+     "en": "fox",
+     "emoji": "🦊",
+     "he": "שועל"
+    },
+    {
+     "en": "six",
+     "emoji": "6️⃣",
+     "he": "שש"
+    }
+   ],
+   "big": "X x",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter X"
+    },
+    {
+     "he": "היא נשמעת כמו קס, כמו בסוף של המילה"
+    },
+    {
+     "en": "box"
+    },
+    {
+     "he": "x: שני קווים שנחתכים."
+    }
+   ],
+   "id": "abc-g6e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "box",
+   "show": "📦",
+   "id": "abc-g6e14"
+  },
+  {
+   "type": "teach",
+   "title_he": "x בסוף המילה",
+   "body_he": [
+    "x נשמעת כמו קס, ובדרך כלל באה בסוף מילה: box, fox, six."
+   ],
+   "examples": [
+    {
+     "en": "box",
+     "emoji": "📦",
+     "he": "קופסה"
+    },
+    {
+     "en": "fox",
+     "emoji": "🦊",
+     "he": "שועל"
+    },
+    {
+     "en": "six",
+     "emoji": "6️⃣",
+     "he": "שש"
+    }
+   ],
+   "big": "box",
+   "narration": [
+    {
+     "he": "אֶקְס נשמעת כמו קס, בסוף המילה."
+    },
+    {
+     "en": "box, fox, six"
+    }
+   ],
+   "id": "abc-g6e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "x",
+   "options": [
+    {
+     "label": "x",
+     "value": "x"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "z",
+     "value": "z"
+    },
+    {
+     "label": "y",
+     "value": "y"
+    }
+   ],
+   "show": "X",
+   "id": "abc-g6e16"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות Z z",
+   "body_he": [
+    "השם של האות: זִי.",
+    "הצליל שלה: ז.",
+    "z: זיגזג, כמו ברק."
+   ],
+   "examples": [
+    {
+     "en": "zebra",
+     "emoji": "🦓",
+     "he": "זברה"
+    },
+    {
+     "en": "zero",
+     "emoji": "0️⃣",
+     "he": "אפס"
+    }
+   ],
+   "big": "Z z",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter Z"
+    },
+    {
+     "he": "היא נשמעת כמו ז, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "zebra"
+    },
+    {
+     "he": "z: זיגזג, כמו ברק."
+    }
+   ],
+   "id": "abc-g6e17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "z",
+   "options": [
+    {
+     "label": "z",
+     "value": "z"
+    },
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "x",
+     "value": "x"
+    }
+   ],
+   "audio": "zebra",
+   "show": "🦓",
+   "id": "abc-g6e18"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "z",
+   "options": [
+    {
+     "label": "z",
+     "value": "z"
+    },
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "x",
+     "value": "x"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    }
+   ],
+   "audio": "letter Z",
+   "id": "abc-g6e19"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "D",
+     "d"
+    ],
+    [
+     "Y",
+     "y"
+    ],
+    [
+     "X",
+     "x"
+    ],
+    [
+     "Z",
+     "z"
+    ]
+   ],
+   "say": {
+    "d": "letter D",
+    "D": "letter D",
+    "y": "letter Y",
+    "Y": "letter Y",
+    "x": "letter X",
+    "X": "letter X",
+    "z": "letter Z",
+    "Z": "letter Z"
+   },
+   "id": "abc-g6e20"
+  }
+ ]
+}

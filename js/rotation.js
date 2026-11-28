@@ -6,6 +6,7 @@ import { SUBJECTS, subjectOf } from './insights.js';
 import { rotation, gradeFit } from './learnRules.js';
 import { loadKnow } from './course.js';
 import { doneLessonIds } from './progress.js';
+import { focusNow } from './focus.js';
 
 export const DEFAULT_ROUND_MIN = 20;
 
@@ -38,6 +39,8 @@ async function exhausted(profile) {
 export async function roundNow(profile) {
   const quota = roundMinutes(profile);
   if (!quota || !profile?.id) return null;
+  // A learner on a focus track has one subject only, so there is nothing to rotate.
+  if ((await focusNow(profile).catch(() => null))?.active) return null;
   const today = localISO();
   const rows = (await store.byIndex('attempts', 'profile_id', profile.id))
     .filter((a) => a.type === 'session' && a.date === today)
