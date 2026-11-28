@@ -1,0 +1,326 @@
+{
+ "id": "abc-q2",
+ "unit_id": "abc3",
+ "title_he": "⭐ בוחן קטן",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "בוחן קטן: n m r u, b f g",
+   "body_he": [
+    "שתים עשרה שאלות קצרות. זוכרים את המחבט והכדור של b?"
+   ],
+   "examples": [],
+   "big": "⭐",
+   "say_he": "בוחן קטן: n m r u, b f g שתים עשרה שאלות קצרות. זוכרים את המחבט והכדור של b?",
+   "id": "abc-q2e1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    }
+   ],
+   "show": "N",
+   "id": "abc-q2e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "r",
+   "options": [
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    }
+   ],
+   "audio": "letter R",
+   "id": "abc-q2e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "show": "M",
+   "id": "abc-q2e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "U",
+   "options": [
+    {
+     "label": "U",
+     "value": "U"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "V",
+     "value": "V"
+    },
+    {
+     "label": "O",
+     "value": "O"
+    }
+   ],
+   "show": "u",
+   "id": "abc-q2e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "B",
+   "id": "abc-q2e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-q2e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "F",
+   "options": [
+    {
+     "label": "F",
+     "value": "F"
+    },
+    {
+     "label": "T",
+     "value": "T"
+    },
+    {
+     "label": "L",
+     "value": "L"
+    },
+    {
+     "label": "E",
+     "value": "E"
+    }
+   ],
+   "show": "f",
+   "id": "abc-q2e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "letter G",
+   "id": "abc-q2e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽",
+   "id": "abc-q2e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    }
+   ],
+   "audio": "nest",
+   "show": "🪺",
+   "id": "abc-q2e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "H",
+   "options": [
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "K",
+     "value": "K"
+    }
+   ],
+   "show": "h",
+   "id": "abc-q2e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "r",
+   "options": [
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    }
+   ],
+   "show": "R",
+   "id": "abc-q2e13"
+  }
+ ],
+ "shuffle": true
+}

@@ -5,6 +5,7 @@ import { WEAK, MASTERED } from '../learnRules.js';
 import { roundNow, isLocked } from '../rotation.js';
 import { roundCard } from './round.js';
 import { subjectOf } from '../insights.js';
+import { focusNow } from '../focus.js';
 
 // Confetti for the lesson-complete screen: a handful of coloured bits that fall once (CSS does the motion).
 const confetti = (n = 24) => el('div', { class: 'confetti', 'aria-hidden': 'true' }, Array.from({ length: n }, (_, i) =>
@@ -23,7 +24,11 @@ function scoreCard(p) {
   else if (p.activeMin >= 1) add('good', '⏱️', `${p.activeMin} דקות נספרו לך כזמן למידה.`);
   if (p.guessy) add('warn', '🎲', 'בגלל הניחושים השיעור לא נחשב כידוע. כדאי לחזור עליו לאט, ואז הוא ייחשב.');
   else if (p.guesses > 0) add('warn', '🎲', p.guesses === 1 ? 'היה ניחוש אחד. ניחוש לא מלמד, אז כדאי לקרוא כל שאלה עד הסוף.' : `היו ${p.guesses} ניחושים. ניחוש לא מלמד, אז כדאי לקרוא כל שאלה עד הסוף.`);
-  if (!p.guessy && p.repeat !== 'mastered') {
+  // A focus-track lesson (js/focus.js) opens the next one only from its pass mark.
+  if (p.passMark && !p.guessy) {
+    if (p.accuracy >= p.passMark) add('good', '🏅', `עברת! עוברים מ־${p.passMark}, וקיבלת ${p.accuracy}. השיעור הבא במסלול נפתח.`);
+    else add('neutral', '💪', `כמעט! עוברים מ־${p.passMark}, והפעם יצא ${p.accuracy}. עוד סיבוב, והשיעור הבא נפתח.`);
+  } else if (!p.guessy && p.repeat !== 'mastered') {
     if (p.accuracy >= MASTERED) add('good', '✅', 'השיעור נחשב אצלך כשולט (90% ומעלה).');
     else if (p.accuracy >= WEAK) add('neutral', '👍', `השיעור עבר (${p.accuracy}%). מ־90% ומעלה הוא נחשב שליטה.`);
   }
@@ -81,6 +86,27 @@ export async function renderComplete(root, nav, p) {
     } catch { nextRow = null; }
   }
 
+  // After a focus-track lesson: on to the track's next lesson, or another round of this one.
+  let trackRow = null;
+  if (p.track) {
+    try {
+      const focus = await focusNow(await getProfile());
+      if (focus?.complete && p.lessonId === focus.track.units.at(-1).lessons.at(-1) && p.accuracy >= (p.passMark || 0)) {
+        trackRow = el('div', { class: 'next-up', style: '--course: #e0a100' }, el('div', { class: 'next-lesson done-course' },
+          el('span', { class: 'next-icon' }, '🏆'),
+          el('span', { class: 'next-text' }, el('span', { class: 'next-kicker' }, `עברת את מבחן האלופים!`), el('span', { class: 'next-title' }, 'כל 26 האותיות, גדולות וקטנות. ממשיכים הלאה במסלול'))));
+      } else if (focus?.current) {
+        const again = focus.current === p.lessonId;
+        trackRow = el('div', { class: 'next-up', style: '--course: #e0a100' },
+          el('button', { class: 'next-lesson', type: 'button', onclick: () => nav('lesson', { lessonId: focus.current }) },
+            el('span', { class: 'next-icon' }, again ? '↻' : focus.track.icon),
+            el('span', { class: 'next-text' }, el('span', { class: 'next-kicker' }, again ? 'עוד סיבוב' : 'השיעור הבא'),
+              el('span', { class: 'next-title' }, ...mixed((await (await import('../course.js')).loadCourse()).lesson_titles?.[focus.current] || ''))),
+            el('span', { class: 'next-arrow' }, '←')));
+      }
+    } catch { trackRow = null; }
+  }
+
   // Short full-screen beats first (XP flying in, then the streak), one "המשך" each, then the summary.
   const stars = () => el('span', { class: 'stars', 'aria-hidden': 'true' }, Array.from({ length: 8 }, (_, i) => {
     const a = (i / 8) * Math.PI * 2;
@@ -124,14 +150,14 @@ export async function renderComplete(root, nav, p) {
     p.goalMetNow ? el('p', { class: 'goal-met' }, 'עמדתם ביעד היומי ✔') : null,
     // What counted and what didn't, and why, so the kid understands the rules.
     scoreCard(p),
-    !roundRow && p.accuracy < WEAK && !String(p.lessonId).startsWith('tp-') && !String(p.lessonId).startsWith('coach') ? el('div', { class: 'retry-row' },
+    !roundRow && !trackRow && p.accuracy < WEAK && !String(p.lessonId).startsWith('tp-') && !String(p.lessonId).startsWith('coach') ? el('div', { class: 'retry-row' },
       el('p', {}, '↻ השיעור הזה מסומן במסלול "לחזק". כשחוזרים עליו ומשתפרים, מקבלים שוב XP.'),
       el('button', { class: 'btn', type: 'button', onclick: () => nav('lesson', { lessonId: p.lessonId }) }, 'לנסות שוב עכשיו')) : null,
     // Think lessons: a recap of the ideas the lesson taught (the concept cards' titles).
     p.concepts?.length ? el('div', { class: 'recap' },
       el('div', { class: 'recap-head' }, '📚 מה למדנו'),
       el('ul', { class: 'recap-list' }, p.concepts.map((t) => el('li', {}, el('span', { class: 'recap-check' }, '✓'), ...mixed(t))))) : null,
-    roundRow || nextRow,
-    el('button', { class: `btn ${nextRow || roundRow ? '' : 'primary'} wide`, type: 'button', onclick: () => nav('path') }, nextRow ? 'חזרה למסלול' : 'המשך')));
+    roundRow || nextRow || trackRow,
+    el('button', { class: `btn ${nextRow || roundRow || trackRow ? '' : 'primary'} wide`, type: 'button', onclick: () => nav('path') }, nextRow || trackRow ? 'חזרה למסלול' : 'המשך')));
   }
 }

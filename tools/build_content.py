@@ -8,6 +8,7 @@ import os
 import re
 
 from starter_content import STARTER_UNITS
+import abc_mastery_content
 from unseen_content import UNSEENS
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', 'data')
@@ -661,6 +662,8 @@ def main():
             course['lesson_titles'][lesson_id] = title_he
             ids.append(lesson_id)
         course['starter_units'].append({k: unit[k] for k in ('id', 'title_he', 'title_en')} | {'cefr': 'ABC', 'lessons': ids})
+    # Focus tracks (profile.focus): the ABC mastery track, outside the path order.
+    course['tracks'] = {'abc': abc_mastery_content.build(lessons_out, course['lesson_titles'])}
     # Unseens for middle school: their own track, outside the path. Each one
     # pre-teaches its hardest words, then asks about the passage.
     course['unseen'] = []

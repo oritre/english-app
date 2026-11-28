@@ -1,0 +1,509 @@
+{
+ "id": "abc-q4",
+ "unit_id": "abc5",
+ "title_he": "⭐ בוחן התאומות",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "בוחן התאומות: b d p q",
+   "body_he": [
+    "עשרים שאלות רק על ארבע התאומות. פה צריך כמעט הכל נכון: עוברים מ־95.",
+    "לא ממהרים. בכל שאלה חושבים על המיטה או על הידיים."
+   ],
+   "examples": [],
+   "big": "⭐",
+   "say_he": "בוחן התאומות: b d p q עשרים שאלות רק על ארבע התאומות. פה צריך כמעט הכל נכון: עוברים מ־95. לא ממהרים. בכל שאלה חושבים על המיטה או על הידיים.",
+   "id": "abc-q4e1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "B",
+   "id": "abc-q4e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "show": "D",
+   "id": "abc-q4e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "show": "P",
+   "id": "abc-q4e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "show": "Q",
+   "id": "abc-q4e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-q4e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "letter D",
+   "id": "abc-q4e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "letter P",
+   "id": "abc-q4e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "letter Q",
+   "id": "abc-q4e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "B",
+   "options": [
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "Q",
+     "value": "Q"
+    }
+   ],
+   "show": "b",
+   "id": "abc-q4e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "D",
+   "options": [
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "Q",
+     "value": "Q"
+    }
+   ],
+   "show": "d",
+   "id": "abc-q4e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "bed",
+   "show": "🛏️  _ed",
+   "id": "abc-q4e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "dog",
+   "show": "🐶  _og",
+   "id": "abc-q4e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "pen",
+   "show": "🖊️  _en",
+   "id": "abc-q4e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "duck",
+   "show": "🦆  _uck",
+   "id": "abc-q4e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽  _all",
+   "id": "abc-q4e16"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "queen",
+   "show": "👑  _ueen",
+   "id": "abc-q4e17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "bed",
+   "options": [
+    {
+     "label": "bed",
+     "value": "bed"
+    },
+    {
+     "label": "deb",
+     "value": "deb"
+    },
+    {
+     "label": "bep",
+     "value": "bep"
+    }
+   ],
+   "show": "🛏️",
+   "id": "abc-q4e18"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "dad",
+   "options": [
+    {
+     "label": "dad",
+     "value": "dad"
+    },
+    {
+     "label": "bad",
+     "value": "bad"
+    },
+    {
+     "label": "bab",
+     "value": "bab"
+    }
+   ],
+   "show": "👨",
+   "id": "abc-q4e19"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "door",
+   "show": "🚪",
+   "id": "abc-q4e20"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "audio": "banana",
+   "show": "🍌",
+   "id": "abc-q4e21"
+  }
+ ],
+ "shuffle": true
+}

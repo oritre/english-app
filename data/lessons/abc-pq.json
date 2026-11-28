@@ -1,0 +1,401 @@
+{
+ "id": "abc-pq",
+ "unit_id": "abc5",
+ "title_he": "ארבע התאומות: b d p q",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "ארבע התאומות: b d p q",
+   "body_he": [
+    "יש עוד שתי אותיות שדומות ל־b ול־d: p ו־q.",
+    "הקו בצד שמאל: b (הקו עולה) ו־p (הקו יורד).",
+    "הקו בצד ימין: d (הקו עולה) ו־q (הקו יורד).",
+    "ול־q יש חברה קבועה: אחריה באה כמעט תמיד u, כמו במילה queen, מלכה, כמו אסתר המלכה."
+   ],
+   "examples": [
+    {
+     "en": "queen",
+     "emoji": "👑",
+     "he": "מלכה"
+    },
+    {
+     "en": "pen",
+     "emoji": "🖊️",
+     "he": "עט"
+    },
+    {
+     "en": "ball",
+     "emoji": "⚽",
+     "he": "כדור"
+    },
+    {
+     "en": "dog",
+     "emoji": "🐶",
+     "he": "כלב"
+    }
+   ],
+   "big": "b d p q",
+   "narration": [
+    {
+     "he": "הקו משמאל: בִּי למעלה, פִּי למטה. הקו מימין: דִּי למעלה, קְיוּ למטה. אחרי קְיוּ באה כמעט תמיד יוּ, כמו ב"
+    },
+    {
+     "en": "queen"
+    }
+   ],
+   "id": "abc-pqe1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות Q q",
+   "body_he": [
+    "השם של האות: קְיוּ.",
+    "הצליל שלה: קוו, וכמעט תמיד באה אחריה u.",
+    "Q גדולה היא עיגול עם זנב קטן. q קטנה היא עיגול וקו שיורד למטה."
+   ],
+   "examples": [
+    {
+     "en": "queen",
+     "emoji": "👑",
+     "he": "מלכה"
+    },
+    {
+     "en": "quiet",
+     "emoji": "🤫",
+     "he": "שקט"
+    }
+   ],
+   "big": "Q q",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter Q"
+    },
+    {
+     "he": "היא נשמעת כמו קוו, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "queen"
+    }
+   ],
+   "id": "abc-pqe2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "show": "Q",
+   "id": "abc-pqe3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "show": "P",
+   "id": "abc-pqe4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "letter Q",
+   "id": "abc-pqe5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "letter P",
+   "id": "abc-pqe6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "q",
+   "options": [
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "queen",
+   "show": "👑",
+   "id": "abc-pqe7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "pen",
+   "show": "🖊️",
+   "id": "abc-pqe8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "Q",
+   "options": [
+    {
+     "label": "Q",
+     "value": "Q"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "G",
+     "value": "G"
+    },
+    {
+     "label": "D",
+     "value": "D"
+    }
+   ],
+   "show": "q",
+   "id": "abc-pqe9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "P",
+   "options": [
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "Q",
+     "value": "Q"
+    },
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "D",
+     "value": "D"
+    }
+   ],
+   "show": "p",
+   "id": "abc-pqe10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "B",
+   "id": "abc-pqe11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    }
+   ],
+   "show": "D",
+   "id": "abc-pqe12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הגדולה",
+   "answer": "Q",
+   "options": [
+    {
+     "label": "Q",
+     "value": "Q"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "O",
+     "value": "O"
+    },
+    {
+     "label": "G",
+     "value": "G"
+    }
+   ],
+   "audio": "letter Q",
+   "id": "abc-pqe13"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "B",
+     "b"
+    ],
+    [
+     "D",
+     "d"
+    ],
+    [
+     "P",
+     "p"
+    ],
+    [
+     "Q",
+     "q"
+    ]
+   ],
+   "say": {
+    "b": "letter B",
+    "B": "letter B",
+    "d": "letter D",
+    "D": "letter D",
+    "p": "letter P",
+    "P": "letter P",
+    "q": "letter Q",
+    "Q": "letter Q"
+   },
+   "id": "abc-pqe14"
+  }
+ ]
+}

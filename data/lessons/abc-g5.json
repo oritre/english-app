@@ -1,0 +1,549 @@
+{
+ "id": "abc-g5",
+ "unit_id": "abc4",
+ "title_he": "p j v w",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "p, ועוד שלוש",
+   "body_he": [
+    "p נשמעת כמו פּ עם דגש. היא יורדת מתחת לשורה, כמו ק בעברית שיורדת למטה.",
+    "גם j, v ו־w בשיעור. v ו־w דומות, ושומעים את ההבדל בשפתיים."
+   ],
+   "examples": [],
+   "big": "P p",
+   "say_he": "בשיעור הזה האות פִּי, שיורדת מתחת לשורה, ועוד שלוש אותיות.",
+   "id": "abc-g5e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות P p",
+   "body_he": [
+    "השם של האות: פִּי.",
+    "הצליל שלה: פּ (עם דגש).",
+    "P גדולה ו־p קטנה נראות אותו דבר, רק ש־p הקטנה יורדת מתחת לשורה."
+   ],
+   "examples": [
+    {
+     "en": "pen",
+     "emoji": "🖊️",
+     "he": "עט"
+    },
+    {
+     "en": "pear",
+     "emoji": "🍐",
+     "he": "אגס"
+    },
+    {
+     "en": "pizza",
+     "emoji": "🍕",
+     "he": "פיצה"
+    }
+   ],
+   "big": "P p",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter P"
+    },
+    {
+     "he": "היא נשמעת כמו פּ (עם דגש), כמו בהתחלה של המילה"
+    },
+    {
+     "en": "pen"
+    }
+   ],
+   "id": "abc-g5e2"
+  },
+  {
+   "type": "teach",
+   "title_he": "p יורדת למטה",
+   "body_he": [
+    "p: הקו יורד למטה מתחת לשורה, והעיגול למעלה מימין.",
+    "b: הקו עולה למעלה, והעיגול למטה מימין.",
+    "אותו צד, כיוון הפוך: b עולה, p יורדת."
+   ],
+   "examples": [
+    {
+     "en": "pen",
+     "emoji": "🖊️",
+     "he": "עט"
+    },
+    {
+     "en": "ball",
+     "emoji": "⚽",
+     "he": "כדור"
+    }
+   ],
+   "big": "b p",
+   "narration": [
+    {
+     "he": "פִּי: הקו יורד למטה. בִּי: הקו עולה למעלה. אותו צד, כיוון הפוך."
+    },
+    {
+     "en": "pen, ball"
+    }
+   ],
+   "id": "abc-g5e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    }
+   ],
+   "audio": "pen",
+   "show": "🖊️",
+   "id": "abc-g5e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "pear",
+   "show": "🍐",
+   "id": "abc-g5e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "show": "P",
+   "id": "abc-g5e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "p",
+   "options": [
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    }
+   ],
+   "audio": "letter P",
+   "id": "abc-g5e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "p",
+     "value": "p"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-g5e8"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות J j",
+   "body_he": [
+    "השם של האות: גֵ'יי.",
+    "הצליל שלה: ג'.",
+    "j: קו שיורד למטה ומתעקם שמאלה, ועם נקודה למעלה."
+   ],
+   "examples": [
+    {
+     "en": "juice",
+     "emoji": "🧃",
+     "he": "מיץ"
+    },
+    {
+     "en": "jar",
+     "emoji": "🫙",
+     "he": "צנצנת"
+    }
+   ],
+   "big": "J j",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter J"
+    },
+    {
+     "he": "היא נשמעת כמו ג', כמו בהתחלה של המילה"
+    },
+    {
+     "en": "juice"
+    },
+    {
+     "he": "j: קו שיורד למטה ומתעקם שמאלה, ועם נקודה למעלה."
+    }
+   ],
+   "id": "abc-g5e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "j",
+   "options": [
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "y",
+     "value": "y"
+    }
+   ],
+   "audio": "juice",
+   "show": "🧃",
+   "id": "abc-g5e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "j",
+   "options": [
+    {
+     "label": "j",
+     "value": "j"
+    },
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "y",
+     "value": "y"
+    }
+   ],
+   "show": "J",
+   "id": "abc-g5e11"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות V v",
+   "body_he": [
+    "השם של האות: וִי.",
+    "הצליל שלה: ו, כמו בהתחלה של van.",
+    "v: עמק אחד מחודד."
+   ],
+   "examples": [
+    {
+     "en": "van",
+     "emoji": "🚐",
+     "he": "טנדר"
+    },
+    {
+     "en": "violin",
+     "emoji": "🎻",
+     "he": "כינור"
+    }
+   ],
+   "big": "V v",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter V"
+    },
+    {
+     "he": "היא נשמעת כמו ו, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "van"
+    },
+    {
+     "he": "v: עמק אחד מחודד."
+    }
+   ],
+   "id": "abc-g5e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "v",
+   "options": [
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "f",
+     "value": "f"
+    }
+   ],
+   "audio": "van",
+   "show": "🚐",
+   "id": "abc-g5e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "v",
+   "options": [
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "y",
+     "value": "y"
+    }
+   ],
+   "show": "V",
+   "id": "abc-g5e14"
+  },
+  {
+   "type": "teach",
+   "title_he": "האות W w",
+   "body_he": [
+    "השם של האות: דַּאבֶּל יוּ.",
+    "הצליל שלה: וו, שפתיים עגולות כמו בנשיקה קטנה.",
+    "w: שני עמקים, כמו שני u צמודים."
+   ],
+   "examples": [
+    {
+     "en": "water",
+     "emoji": "💧",
+     "he": "מים"
+    },
+    {
+     "en": "watch",
+     "emoji": "⌚",
+     "he": "שעון"
+    },
+    {
+     "en": "window",
+     "emoji": "🪟",
+     "he": "חלון"
+    }
+   ],
+   "big": "W w",
+   "narration": [
+    {
+     "he": "זאת האות"
+    },
+    {
+     "en": "letter W"
+    },
+    {
+     "he": "היא נשמעת כמו וו, כמו בהתחלה של המילה"
+    },
+    {
+     "en": "water"
+    },
+    {
+     "he": "w: שני עמקים, כמו שני u צמודים."
+    }
+   ],
+   "id": "abc-g5e15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "w",
+   "options": [
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    }
+   ],
+   "audio": "water",
+   "show": "💧",
+   "id": "abc-g5e16"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "w",
+   "options": [
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    }
+   ],
+   "audio": "letter W",
+   "id": "abc-g5e17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "W",
+   "options": [
+    {
+     "label": "W",
+     "value": "W"
+    },
+    {
+     "label": "M",
+     "value": "M"
+    },
+    {
+     "label": "V",
+     "value": "V"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    }
+   ],
+   "show": "w",
+   "id": "abc-g5e18"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "P",
+     "p"
+    ],
+    [
+     "J",
+     "j"
+    ],
+    [
+     "V",
+     "v"
+    ],
+    [
+     "W",
+     "w"
+    ]
+   ],
+   "say": {
+    "p": "letter P",
+    "P": "letter P",
+    "j": "letter J",
+    "J": "letter J",
+    "v": "letter V",
+    "V": "letter V",
+    "w": "letter W",
+    "W": "letter W"
+   },
+   "id": "abc-g5e19"
+  }
+ ]
+}

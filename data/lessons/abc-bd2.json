@@ -1,0 +1,325 @@
+{
+ "id": "abc-bd2",
+ "unit_id": "abc5",
+ "title_he": "b ו־d בתוך מילים",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "b ו־d בתוך מילים",
+   "body_he": [
+    "עכשיו מוצאים את b ואת d בתוך מילים.",
+    "מקשיבים: בּ או ד? ואז בודקים בעיניים: קודם הקו (b) או קודם הבטן (d)?"
+   ],
+   "examples": [
+    {
+     "en": "bad",
+     "emoji": null,
+     "he": "רע"
+    },
+    {
+     "en": "dad",
+     "emoji": "👨",
+     "he": "אבא"
+    },
+    {
+     "en": "bed",
+     "emoji": "🛏️",
+     "he": "מיטה"
+    },
+    {
+     "en": "bug",
+     "emoji": "🐞",
+     "he": "חרק"
+    }
+   ],
+   "big": "dad",
+   "say_he": "עכשיו מוצאים את בִּי ואת דִּי בתוך מילים. מקשיבים, ואז בודקים בעיניים: קודם הקו, או קודם הבטן?",
+   "id": "abc-bd2e1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "bed",
+   "show": "🛏️  _ed",
+   "id": "abc-bd2e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "dog",
+   "show": "🐶  _og",
+   "id": "abc-bd2e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "bat",
+   "show": "🏏  _at",
+   "id": "abc-bd2e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "duck",
+   "show": "🦆  _uck",
+   "id": "abc-bd2e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "bed",
+   "options": [
+    {
+     "label": "bed",
+     "value": "bed"
+    },
+    {
+     "label": "deb",
+     "value": "deb"
+    },
+    {
+     "label": "beb",
+     "value": "beb"
+    }
+   ],
+   "show": "🛏️",
+   "id": "abc-bd2e6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "dog",
+   "options": [
+    {
+     "label": "dog",
+     "value": "dog"
+    },
+    {
+     "label": "bog",
+     "value": "bog"
+    },
+    {
+     "label": "gob",
+     "value": "gob"
+    }
+   ],
+   "show": "🐶",
+   "id": "abc-bd2e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽  _all",
+   "id": "abc-bd2e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "door",
+   "show": "🚪  _oor",
+   "id": "abc-bd2e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "dad",
+   "options": [
+    {
+     "label": "dad",
+     "value": "dad"
+    },
+    {
+     "label": "bab",
+     "value": "bab"
+    },
+    {
+     "label": "bad",
+     "value": "bad"
+    }
+   ],
+   "show": "👨",
+   "id": "abc-bd2e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "say_he": "איזו מילה כתובה פה נכון? קראו לפי הצלילים",
+   "answer": "bus",
+   "options": [
+    {
+     "label": "bus",
+     "value": "bus"
+    },
+    {
+     "label": "dus",
+     "value": "dus"
+    },
+    {
+     "label": "sub",
+     "value": "sub"
+    }
+   ],
+   "show": "🚌",
+   "id": "abc-bd2e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "כמה פעמים יש b במילה baby?",
+   "say_he": "כמה פעמים יש b במילה baby?",
+   "answer": "2",
+   "options": [
+    {
+     "label": "1",
+     "value": "1"
+    },
+    {
+     "label": "2",
+     "value": "2"
+    },
+    {
+     "label": "3",
+     "value": "3"
+    }
+   ],
+   "show": "baby 👶",
+   "id": "abc-bd2e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות מופיעה פעמיים במילה dad?",
+   "say_he": "איזו אות מופיעה פעמיים במילה dad?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "a",
+     "value": "a"
+    }
+   ],
+   "show": "dad 👨",
+   "id": "abc-bd2e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "drum",
+   "show": "🥁  _rum",
+   "id": "abc-bd2e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה? הקשיבו למילה",
+   "say_he": "איזו אות חסרה? הקשיבו למילה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "bird",
+   "show": "🐦  _ird",
+   "id": "abc-bd2e15"
+  }
+ ]
+}

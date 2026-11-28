@@ -301,8 +301,9 @@ export async function renderParentKid(root, nav, { profileId }) {
 }
 
 // On the learner's own home screen: the parent's goals and how far along they are.
-export async function goalStrip(profile) {
-  const goals = (profile.goals || []).filter((g) => g.kind !== 'quality');
+// onlySubject: a learner on a focus track (js/focus.js) sees only that subject's goals.
+export async function goalStrip(profile, onlySubject = null) {
+  const goals = (profile.goals || []).filter((g) => g.kind !== 'quality' && (!onlySubject || !g.subject || g.subject === onlySubject));
   if (!goals.length) return null;
   const data = await reportData(profile.id);
   const today = localISO();

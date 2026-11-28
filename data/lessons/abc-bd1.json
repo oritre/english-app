@@ -1,0 +1,344 @@
+{
+ "id": "abc-bd1",
+ "unit_id": "abc5",
+ "title_he": "b או d? המיטה והידיים",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "התאומות b ו־d",
+   "body_he": [
+    "עכשיו כשמכירים את b ואת d, מתאמנים להבדיל ביניהן מהר ובלי לטעות.",
+    "שני טריקים: המיטה והידיים. בוחרים את הטריק שהכי עוזר."
+   ],
+   "examples": [
+    {
+     "en": "b",
+     "emoji": null,
+     "he": "בּ"
+    },
+    {
+     "en": "d",
+     "emoji": null,
+     "he": "ד"
+    }
+   ],
+   "big": "b d",
+   "say_he": "עכשיו מתאמנים להבדיל בין בִּי לדִּי, מהר ובלי לטעות. יש שני טריקים: המיטה והידיים.",
+   "id": "abc-bd1e1"
+  },
+  {
+   "type": "teach",
+   "title_he": "הטריק של המיטה: bed",
+   "body_he": [
+    "כתבו בראש את המילה bed, מיטה. היא נראית כמו מיטה!",
+    "b היא הראש של המיטה, בצד שמאל. d היא הרגליים, בצד ימין. ה־e באמצע היא השמיכה.",
+    "וזה גם הסדר של הקריאה: מתחילים משמאל ב־b, ומסיימים ב־d."
+   ],
+   "examples": [
+    {
+     "en": "bed",
+     "emoji": "🛏️",
+     "he": "מיטה"
+    }
+   ],
+   "big": "bed",
+   "narration": [
+    {
+     "he": "המילה"
+    },
+    {
+     "en": "bed"
+    },
+    {
+     "he": "נראית כמו מיטה. בִּי היא הראש של המיטה, משמאל. דִּי היא הרגליים, מימין."
+    }
+   ],
+   "id": "abc-bd1e2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "show": "B",
+   "id": "abc-bd1e3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "show": "D",
+   "id": "abc-bd1e4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "letter D",
+   "id": "abc-bd1e5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "letter B",
+   "id": "abc-bd1e6"
+  },
+  {
+   "type": "teach",
+   "title_he": "הטריק של הידיים",
+   "body_he": [
+    "קמצו את שתי הידיים לאגרוף, הרימו את האגודלים למעלה, וצמדו את האגרופים זה לזה.",
+    "היד השמאלית עושה b: האגודל הוא הקו, והאגרוף הוא הבטן.",
+    "היד הימנית עושה d. ביחד הן עושות מיטה: b בשמאל, d בימין, כמו במילה bed."
+   ],
+   "examples": [
+    {
+     "en": "bed",
+     "emoji": "👍🛏️👍",
+     "he": "מיטה"
+    }
+   ],
+   "big": "👍 👍",
+   "narration": [
+    {
+     "he": "קמצו אגרופים והרימו אגודלים. יד שמאל עושה בִּי, יד ימין עושה דִּי. ביחד הן מיטה:"
+    },
+    {
+     "en": "bed"
+    }
+   ],
+   "id": "abc-bd1e7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "bed",
+   "show": "🛏️",
+   "id": "abc-bd1e8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "dog",
+   "show": "🐶",
+   "id": "abc-bd1e9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "ball",
+   "show": "⚽",
+   "id": "abc-bd1e10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "duck",
+   "show": "🦆",
+   "id": "abc-bd1e11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "D",
+   "options": [
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    }
+   ],
+   "show": "d",
+   "id": "abc-bd1e12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "B",
+   "options": [
+    {
+     "label": "B",
+     "value": "B"
+    },
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    }
+   ],
+   "show": "b",
+   "id": "abc-bd1e13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "d",
+   "options": [
+    {
+     "label": "d",
+     "value": "d"
+    },
+    {
+     "label": "b",
+     "value": "b"
+    }
+   ],
+   "audio": "door",
+   "show": "🚪",
+   "id": "abc-bd1e14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "b",
+   "options": [
+    {
+     "label": "b",
+     "value": "b"
+    },
+    {
+     "label": "d",
+     "value": "d"
+    }
+   ],
+   "audio": "banana",
+   "show": "🍌",
+   "id": "abc-bd1e15"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "B",
+     "b"
+    ],
+    [
+     "D",
+     "d"
+    ],
+    [
+     "P",
+     "p"
+    ]
+   ],
+   "say": {
+    "b": "letter B",
+    "B": "letter B",
+    "d": "letter D",
+    "D": "letter D",
+    "p": "letter P",
+    "P": "letter P"
+   },
+   "id": "abc-bd1e16"
+  }
+ ]
+}

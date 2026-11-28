@@ -1,0 +1,397 @@
+{
+ "id": "abc-order",
+ "unit_id": "abc6",
+ "title_he": "כל האותיות לפי הסדר",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "כל 26 האותיות, לפי הסדר",
+   "body_he": [
+    "עכשיו מכירים את כל האותיות! באנגלית יש להן סדר קבוע, כמו א״ב בעברית: A B C D E F G...",
+    "לחצו על כל שורה ושמעו את השמות לפי הסדר."
+   ],
+   "examples": [
+    {
+     "en": "A B C D E F G",
+     "emoji": null,
+     "he": ""
+    },
+    {
+     "en": "H I J K L M N",
+     "emoji": null,
+     "he": ""
+    },
+    {
+     "en": "O P Q R S T U",
+     "emoji": null,
+     "he": ""
+    },
+    {
+     "en": "V W X Y Z",
+     "emoji": null,
+     "he": ""
+    }
+   ],
+   "big": "A B C",
+   "say_he": "באנגלית לאותיות יש סדר קבוע, כמו אלף בית. לחצו על כל שורה ושמעו את השמות לפי הסדר.",
+   "id": "abc-ordere1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות באה אחרי A B?",
+   "say_he": "איזו אות באה אחרי A B?",
+   "answer": "C",
+   "options": [
+    {
+     "label": "C",
+     "value": "C"
+    },
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "E",
+     "value": "E"
+    }
+   ],
+   "show": "A B _",
+   "id": "abc-ordere2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות באה אחרי B C?",
+   "say_he": "איזו אות באה אחרי B C?",
+   "answer": "D",
+   "options": [
+    {
+     "label": "D",
+     "value": "D"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    },
+    {
+     "label": "B",
+     "value": "B"
+    }
+   ],
+   "show": "B C _",
+   "id": "abc-ordere3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה?",
+   "say_he": "איזו אות חסרה?",
+   "answer": "N",
+   "options": [
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "M",
+     "value": "M"
+    }
+   ],
+   "show": "L M _ O",
+   "id": "abc-ordere4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה?",
+   "say_he": "איזו אות חסרה?",
+   "answer": "Q",
+   "options": [
+    {
+     "label": "Q",
+     "value": "Q"
+    },
+    {
+     "label": "G",
+     "value": "G"
+    },
+    {
+     "label": "O",
+     "value": "O"
+    }
+   ],
+   "show": "O P _ R",
+   "id": "abc-ordere5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "איזו אות חסרה?",
+   "say_he": "איזו אות חסרה?",
+   "answer": "X",
+   "options": [
+    {
+     "label": "X",
+     "value": "X"
+    },
+    {
+     "label": "K",
+     "value": "K"
+    },
+    {
+     "label": "Z",
+     "value": "Z"
+    }
+   ],
+   "show": "V W _ Y Z",
+   "id": "abc-ordere6"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "A",
+     "a"
+    ],
+    [
+     "S",
+     "s"
+    ],
+    [
+     "N",
+     "n"
+    ],
+    [
+     "H",
+     "h"
+    ],
+    [
+     "R",
+     "r"
+    ]
+   ],
+   "say": {
+    "a": "letter A",
+    "A": "letter A",
+    "s": "letter S",
+    "S": "letter S",
+    "n": "letter N",
+    "N": "letter N",
+    "h": "letter H",
+    "H": "letter H",
+    "r": "letter R",
+    "R": "letter R"
+   },
+   "id": "abc-ordere7"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "G",
+     "g"
+    ],
+    [
+     "K",
+     "k"
+    ],
+    [
+     "L",
+     "l"
+    ],
+    [
+     "F",
+     "f"
+    ],
+    [
+     "B",
+     "b"
+    ]
+   ],
+   "say": {
+    "g": "letter G",
+    "G": "letter G",
+    "k": "letter K",
+    "K": "letter K",
+    "l": "letter L",
+    "L": "letter L",
+    "f": "letter F",
+    "F": "letter F",
+    "b": "letter B",
+    "B": "letter B"
+   },
+   "id": "abc-ordere8"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "D",
+     "d"
+    ],
+    [
+     "P",
+     "p"
+    ],
+    [
+     "Q",
+     "q"
+    ],
+    [
+     "U",
+     "u"
+    ],
+    [
+     "M",
+     "m"
+    ]
+   ],
+   "say": {
+    "d": "letter D",
+    "D": "letter D",
+    "p": "letter P",
+    "P": "letter P",
+    "q": "letter Q",
+    "Q": "letter Q",
+    "u": "letter U",
+    "U": "letter U",
+    "m": "letter M",
+    "M": "letter M"
+   },
+   "id": "abc-ordere9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מה שמה של האות הראשונה?",
+   "say_he": "מה שמה של האות הראשונה?",
+   "answer": "A",
+   "options": [
+    {
+     "label": "A",
+     "value": "A"
+    },
+    {
+     "label": "S",
+     "value": "S"
+    },
+    {
+     "label": "E",
+     "value": "E"
+    }
+   ],
+   "show": "A B C",
+   "id": "abc-ordere10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "a",
+   "options": [
+    {
+     "label": "a",
+     "value": "a"
+    },
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "e",
+     "value": "e"
+    },
+    {
+     "label": "o",
+     "value": "o"
+    }
+   ],
+   "audio": "letter A",
+   "id": "abc-ordere11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "s",
+   "options": [
+    {
+     "label": "s",
+     "value": "s"
+    },
+    {
+     "label": "a",
+     "value": "a"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "z",
+     "value": "z"
+    }
+   ],
+   "audio": "letter S",
+   "id": "abc-ordere12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "audio": "letter H",
+   "id": "abc-ordere13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    }
+   ],
+   "audio": "letter N",
+   "id": "abc-ordere14"
+  }
+ ]
+}

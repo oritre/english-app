@@ -41,6 +41,15 @@ unlock_courses ('subject:course'). Open one when the data shows the kid is ready
 To lower a level, set think_level. A mastered lesson (90+) can be repeated once
 without XP, then it closes.
 
+A focus track keeps one learner on a single track until it is mastered (ori,
+2026-11-28: Re'i on the letters). While profile.focus is set and the track's last
+test is not passed, the learner sees only English, and in it only the track; the
+20-minute round is off. Everything opens again by itself when the track is passed;
+then clear the field. focus_progress in the summary shows each lesson's best score
+against its pass mark. Plan modules are hidden while the focus is on.
+  python3 tools/coach.py set CODE PROFILE_ID 'focus={"track": "abc", "since": "2026-11-28"}'
+  python3 tools/coach.py set CODE PROFILE_ID 'focus=null'
+
 General knowledge ("ידע כללי", data/know.json, lessons k-*) works the same way:
 a narrated cartoon, then a short quiz; know_plan has the same shape as think_plan.
 """
@@ -138,6 +147,22 @@ def think_stats(p, results, done, since28):
     return out
 
 
+def focus_progress(p, progress):
+    """Best score against the pass mark for each lesson of the learner's focus track (same rule as js/focus.js)."""
+    tid = (p.get('focus') or {}).get('track')
+    if not tid:
+        return None
+    try:
+        track = json.load(open(os.path.join(ROOT, 'data/course.json'), encoding='utf-8'))['tracks'][tid]
+    except (OSError, KeyError):
+        return None
+    best = {r['lesson_id']: r.get('best_accuracy') or 0 for r in progress
+            if r.get('profile_id') == p['id'] and r.get('status') == 'done' and not r.get('skipped')}
+    rows = {i: {'best': best.get(i), 'pass': track['pass'].get(i, 0)} for u in track['units'] for i in u['lessons']}
+    final = track['units'][-1]['lessons'][-1]
+    return {'lessons': rows, 'complete': (best.get(final) or -1) >= track['pass'].get(final, 0)}
+
+
 def summary(code, days):
     profiles = fetch(code, 'profiles')
     attempts = fetch(code, 'attempts')
@@ -185,6 +210,8 @@ def summary(code, days):
             # Practice rounds (tp-<course>) this week: a finished course still being practised.
             'think_level': p.get('think_level'),
             'unlock_courses': p.get('unlock_courses'),  # 'subject:course' above the grade that you opened
+            # A focus track (profile.focus, js/focus.js): only it is open until its last test is passed.
+            'focus': p.get('focus'), 'focus_progress': focus_progress(p, progress),
             # Levels the app moved by itself (3 rounds 90+ up, 3 under 50 down); a think_level you set replaces them.
             'think_auto': p.get('think_auto'),
             # Replays of lessons already mastered (90+): no XP, not counted as learning time (since v56).

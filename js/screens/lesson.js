@@ -1,4 +1,5 @@
-import { el, mixed } from '../util.js';
+import { el, mixed, shuffle } from '../util.js';
+import { focusNow, inTrack, passMark } from '../focus.js';
 import { loadLesson, loadThink, loadKnow, loadParasha } from '../course.js';
 import { rendererFor, isSupported } from '../exercises/index.js';
 import { forGrade } from '../storyLogic.js';
@@ -30,15 +31,20 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
   if (profile?.asr && getSettings().asr !== profile.asr) setSetting('asr', profile.asr);
   // A subject that used its minutes in today's round opens again once the others had theirs.
   if (isLocked(await roundNow(profile).catch(() => null), lessonId === COACH_LESSON ? 'coach' : lessonId)) { nav('path'); return; }
+  // A learner on a focus track opens only the track's lessons, in order (js/focus.js).
+  const focus = await focusNow(profile).catch(() => null);
+  if (focus?.active && (lessonId === COACH_LESSON || !inTrack(focus.track, lessonId) || focus.states[lessonId] === 'locked')) { nav('path'); return; }
   const lesson = lessonId === COACH_LESSON ? coachLesson(profile, module) : await loadLesson(lessonId);
   if (lessonId === COACH_LESSON) lessonId = lesson.id;
   // A lesson done before: a mastered one is only a repeat (no XP, not learning
   // time), a weak one is worth redoing. See learnRules.js.
   const prev = await lessonProgress(lessonId).catch(() => null);
-  const repeat = repeatKind(lessonId, prev);
+  // A focus-track lesson counts as passed only from its pass mark.
+  const pass = passMark(focus?.track, lessonId);
+  const repeat = repeatKind(lessonId, prev, pass);
   // A mastered lesson opens for one repeat only, and nothing above the learner's
   // grade opens unless the weekly review opened it (learnRules.js).
-  if (repeatClosed(lessonId, prev)) { nav('path'); return; }
+  if (repeatClosed(lessonId, prev, pass)) { nav('path'); return; }
   const subj = subjectOfLesson(lessonId);
   if (lesson.course && subj !== 'english') {
     const data = await (subj === 'know' ? loadKnow() : subj === 'parasha' ? loadParasha() : loadThink()).catch(() => null);
@@ -52,7 +58,9 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
   setReadAloud(readAloud);
   // The home Pi records the lesson's lines in a natural voice while the first exercise is up.
   warmSpeech(spokenLines(exercises, { thinkAloud: readAloud }));
-  const queue = exercises.slice();
+  // Quizzes and tests (lesson.shuffle) ask in a new order every round; their opening card stays first.
+  const lead = lesson.shuffle ? exercises.findIndex((e) => e.type !== 'teach') : 0;
+  const queue = lesson.shuffle && lead >= 0 ? [...exercises.slice(0, lead), ...shuffle(exercises.slice(lead))] : exercises.slice();
   const mistakes = new Set();
   let total = exercises.length;
   let solved = 0;
@@ -367,7 +375,7 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
     await updateThinkLevel(lesson, lessonId).catch(() => {});
     // The concept cards' titles make the "what we learned" recap on the complete screen.
     const concepts = lesson.course ? exercises.filter((ex) => ex.type === 'teach' && ex.title_he).map((ex) => ex.title_he) : [];
-    nav('complete', { xp, accuracy, durationS: activeS ?? durationS, ...streakInfo, lessonTitle: lesson.title_he, lessonId, course: lesson.course || null, concepts, repeat, prevBest, guessy, guesses, activeMin, fullXp });
+    nav('complete', { xp, accuracy, durationS: activeS ?? durationS, ...streakInfo, lessonTitle: lesson.title_he, lessonId, course: lesson.course || null, concepts, repeat, prevBest, guessy, guesses, activeMin, fullXp, passMark: pass || null, track: lesson.track || null });
   }
 
   // Think courses: three strong rounds in a row raise the course's level, three weak ones lower it.
