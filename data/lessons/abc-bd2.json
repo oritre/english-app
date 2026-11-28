@@ -241,8 +241,8 @@
   },
   {
    "type": "pick",
-   "prompt_he": "בכמה b יש במילה baby?",
-   "say_he": "בכמה b יש במילה baby?",
+   "prompt_he": "כמה פעמים יש b במילה baby?",
+   "say_he": "כמה פעמים יש b במילה baby?",
    "answer": "2",
    "options": [
     {
