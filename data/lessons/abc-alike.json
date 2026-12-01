@@ -1,0 +1,534 @@
+{
+ "id": "abc-alike",
+ "unit_id": "abc6",
+ "title_he": "אותיות שמתבלבלות: n h m, u v, t i f",
+ "track": "abc",
+ "exercises": [
+  {
+   "type": "teach",
+   "title_he": "אותיות שמתבלבלות",
+   "body_he": [
+    "יש עוד כמה אותיות שקל לבלבל. היום מסתכלים עליהן אחת ליד השנייה.",
+    "n גשר אחד נמוך. h אותו גשר עם קו גבוה. m שני גשרים. r רק ענף קטן, בלי גשר שלם.",
+    "u כוס עגולה עם קו קטן מימין. v עמק מחודד, בלי קו.",
+    "t עמוד עם פס חוצה. i קו קטן עם נקודה. f קו גבוה עם כובע מעוקל.",
+    "g עיגול עם זנב למטה. c עיגול פתוח, בלי זנב. k קו גבוה עם שתי ידיים."
+   ],
+   "examples": [
+    {
+     "en": "nest",
+     "emoji": "🪺",
+     "he": "קן"
+    },
+    {
+     "en": "hat",
+     "emoji": "🎩",
+     "he": "כובע"
+    },
+    {
+     "en": "moon",
+     "emoji": "🌙",
+     "he": "ירח"
+    },
+    {
+     "en": "van",
+     "emoji": "🚐",
+     "he": "טנדר"
+    }
+   ],
+   "big": "n h m · u v · t i f",
+   "say_he": "יש עוד כמה אותיות שקל לבלבל. היום מסתכלים עליהן אחת ליד השנייה: גשר אחד, גשר עם קו גבוה, ושני גשרים. כוס עגולה ועמק מחודד. עמוד עם פס, וקו קטן עם נקודה.",
+   "id": "abc-alikee1"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "show": "N",
+   "id": "abc-alikee2"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "r",
+     "value": "r"
+    }
+   ],
+   "show": "H",
+   "id": "abc-alikee3"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "audio": "letter M",
+   "id": "abc-alikee4"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    }
+   ],
+   "audio": "letter N",
+   "id": "abc-alikee5"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "R",
+   "options": [
+    {
+     "label": "R",
+     "value": "R"
+    },
+    {
+     "label": "N",
+     "value": "N"
+    },
+    {
+     "label": "H",
+     "value": "H"
+    },
+    {
+     "label": "P",
+     "value": "P"
+    }
+   ],
+   "show": "r",
+   "id": "abc-alikee6"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "h",
+   "options": [
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "audio": "hat",
+   "show": "🎩",
+   "id": "abc-alikee7"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "n",
+   "options": [
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "m",
+     "value": "m"
+    }
+   ],
+   "audio": "nest",
+   "show": "🪺",
+   "id": "abc-alikee8"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "m",
+   "options": [
+    {
+     "label": "m",
+     "value": "m"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "audio": "moon",
+   "show": "🌙",
+   "id": "abc-alikee9"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "u",
+   "options": [
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "n",
+     "value": "n"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "show": "U",
+   "id": "abc-alikee10"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "v",
+   "options": [
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    },
+    {
+     "label": "y",
+     "value": "y"
+    }
+   ],
+   "audio": "letter V",
+   "id": "abc-alikee11"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "v",
+   "options": [
+    {
+     "label": "v",
+     "value": "v"
+    },
+    {
+     "label": "u",
+     "value": "u"
+    },
+    {
+     "label": "w",
+     "value": "w"
+    }
+   ],
+   "audio": "van",
+   "show": "🚐",
+   "id": "abc-alikee12"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "t",
+   "options": [
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    }
+   ],
+   "show": "T",
+   "id": "abc-alikee13"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "i",
+   "options": [
+    {
+     "label": "i",
+     "value": "i"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    },
+    {
+     "label": "j",
+     "value": "j"
+    }
+   ],
+   "audio": "letter I",
+   "id": "abc-alikee14"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הגדולה של האות הקטנה",
+   "say_he": "מצאו את האות הגדולה של האות הקטנה",
+   "answer": "F",
+   "options": [
+    {
+     "label": "F",
+     "value": "F"
+    },
+    {
+     "label": "T",
+     "value": "T"
+    },
+    {
+     "label": "L",
+     "value": "L"
+    },
+    {
+     "label": "K",
+     "value": "K"
+    }
+   ],
+   "show": "f",
+   "id": "abc-alikee15"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "f",
+   "options": [
+    {
+     "label": "f",
+     "value": "f"
+    },
+    {
+     "label": "t",
+     "value": "t"
+    },
+    {
+     "label": "l",
+     "value": "l"
+    }
+   ],
+   "audio": "fish",
+   "show": "🐟",
+   "id": "abc-alikee16"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "מצאו את האות הקטנה של האות הגדולה",
+   "say_he": "מצאו את האות הקטנה של האות הגדולה",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "q",
+     "value": "q"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "show": "G",
+   "id": "abc-alikee17"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "say_he": "הקשיבו לשם של האות ובחרו את האות הקטנה",
+   "answer": "k",
+   "options": [
+    {
+     "label": "k",
+     "value": "k"
+    },
+    {
+     "label": "h",
+     "value": "h"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "x",
+     "value": "x"
+    }
+   ],
+   "audio": "letter K",
+   "id": "abc-alikee18"
+  },
+  {
+   "type": "pick",
+   "prompt_he": "באיזו אות מתחילה המילה?",
+   "say_he": "באיזו אות מתחילה המילה?",
+   "answer": "g",
+   "options": [
+    {
+     "label": "g",
+     "value": "g"
+    },
+    {
+     "label": "c",
+     "value": "c"
+    },
+    {
+     "label": "k",
+     "value": "k"
+    }
+   ],
+   "audio": "goat",
+   "show": "🐐",
+   "id": "abc-alikee19"
+  },
+  {
+   "type": "match_pairs",
+   "right": "en",
+   "title_he": "התאימו כל אות גדולה לאות הקטנה שלה",
+   "pairs": [
+    [
+     "N",
+     "n"
+    ],
+    [
+     "H",
+     "h"
+    ],
+    [
+     "M",
+     "m"
+    ],
+    [
+     "U",
+     "u"
+    ],
+    [
+     "V",
+     "v"
+    ]
+   ],
+   "say": {
+    "n": "letter N",
+    "N": "letter N",
+    "h": "letter H",
+    "H": "letter H",
+    "m": "letter M",
+    "M": "letter M",
+    "u": "letter U",
+    "U": "letter U",
+    "v": "letter V",
+    "V": "letter V"
+   },
+   "id": "abc-alikee20"
+  }
+ ]
+}

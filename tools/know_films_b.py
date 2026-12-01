@@ -1865,7 +1865,7 @@ jer_f6 = L('k-jer-f6', 'העיר במצור', 'תש"ח: שיירות, מים ב�
 
 jer_f7 = L('k-jer-f7', 'הר הבית בידינו – וירושלים היום', 'שחרור העיר בששת הימים, הכותל, והעיר שחוזרת להיבנות', [
     S('s1', 'ימי ההמתנה', [1, 2, 3],
-      'A crowded synagogue in Jerusalem in late May 1967: men, women in the balcony and children saying Tehillim from '
+      'A crowded synagogue in Jerusalem in late May 1967: men with kippot, women up in the ezrat nashim gallery in long modest dresses with sleeves and head coverings, and children saying Tehillim from '
       'small books with serious, hopeful faces, evening light through the windows.', move='in', fx='sunset',
       art='👴 👨 👩 👦',
       say=sv(["עברו תשע עשרה שנה. ובשנת תשכ\"ז, ישראל שוב הייתה בסכנה גדולה.",

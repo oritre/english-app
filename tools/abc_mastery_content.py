@@ -368,6 +368,25 @@ PQ = [
     CASES('b', 'd', 'p', 'q'),
 ]
 
+# Look-alike letters (weekly review 2026-12-01): after b d p q, Re'i's log still mixes n/h (5 times),
+# n/m (4), t/i (4), u/v, r/n, g/c, k/h and f/t (3 each). One lesson on exactly those pairs, side by side.
+ALIKE = [
+    TEACH('אותיות שמתבלבלות', [
+        'יש עוד כמה אותיות שקל לבלבל. היום מסתכלים עליהן אחת ליד השנייה.',
+        'n גשר אחד נמוך. h אותו גשר עם קו גבוה. m שני גשרים. r רק ענף קטן, בלי גשר שלם.',
+        'u כוס עגולה עם קו קטן מימין. v עמק מחודד, בלי קו.',
+        't עמוד עם פס חוצה. i קו קטן עם נקודה. f קו גבוה עם כובע מעוקל.',
+        'g עיגול עם זנב למטה. c עיגול פתוח, בלי זנב. k קו גבוה עם שתי ידיים.'],
+        [('nest', '🪺', 'קן'), ('hat', '🎩', 'כובע'), ('moon', '🌙', 'ירח'), ('van', '🚐', 'טנדר')], big='n h m · u v · t i f',
+        say_he='יש עוד כמה אותיות שקל לבלבל. היום מסתכלים עליהן אחת ליד השנייה: גשר אחד, גשר עם קו גבוה, ושני גשרים. כוס עגולה ועמק מחודד. עמוד עם פס, וקו קטן עם נקודה.'),
+    UP_LOW('n', ['h', 'm', 'r']), UP_LOW('h', ['n', 'k', 'r']), NAME_LOW('m', ['n', 'h', 'w']), NAME_LOW('n', ['m', 'h', 'u']),
+    LOW_UP('r', ['n', 'h', 'p']), FIRST('hat', '🎩', ['h', 'n', 'k']), FIRST('nest', '🪺', ['n', 'h', 'm']), FIRST('moon', '🌙', ['m', 'n', 'w']),
+    UP_LOW('u', ['v', 'n', 'w']), NAME_LOW('v', ['u', 'w', 'y']), FIRST('van', '🚐', ['v', 'u', 'w']),
+    UP_LOW('t', ['i', 'f', 'l']), NAME_LOW('i', ['t', 'l', 'j']), LOW_UP('f', ['t', 'l', 'k']), FIRST('fish', '🐟', ['f', 't', 'l']),
+    UP_LOW('g', ['c', 'q', 'k']), NAME_LOW('k', ['h', 'c', 'x']), FIRST('goat', '🐐', ['g', 'c', 'k']),
+    CASES('n', 'h', 'm', 'u', 'v'),
+]
+
 # ---------------------------------------------------------------- the whole alphabet
 ORDER = [
     TEACH('כל 26 האותיות, לפי הסדר', [
@@ -477,6 +496,7 @@ TRACK = {
             ('abc-pq', 'ארבע התאומות: b d p q', PQ, 90, None, False),
             ('abc-q4', '⭐ בוחן התאומות', Q4, 95, None, True)]},
         {'id': 'abc6', 'title_he': 'אלופי האותיות', 'title_en': 'A to Z', 'lessons': [
+            ('abc-alike', 'אותיות שמתבלבלות: n h m, u v, t i f', ALIKE, 90, None, False),
             ('abc-order', 'כל האותיות לפי הסדר', ORDER, 80, None, False),
             ('abc-final', '🏆 מבחן האלופים', FINAL, 95, None, True)]},
     ],
