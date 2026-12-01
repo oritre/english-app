@@ -496,7 +496,7 @@ TRACK = {
             ('abc-pq', 'ארבע התאומות: b d p q', PQ, 90, None, False),
             ('abc-q4', '⭐ בוחן התאומות', Q4, 95, None, True)]},
         {'id': 'abc6', 'title_he': 'אלופי האותיות', 'title_en': 'A to Z', 'lessons': [
-            ('abc-alike', 'אותיות שמתבלבלות: n h m, u v, t i f', ALIKE, 90, None, False),
+            ('abc-alike', 'אותיות שמתבלבלות: n h m r, u v, t i f, g c k', ALIKE, 90, None, False),
             ('abc-order', 'כל האותיות לפי הסדר', ORDER, 80, None, False),
             ('abc-final', '🏆 מבחן האלופים', FINAL, 95, None, True)]},
     ],
