@@ -519,7 +519,8 @@ mik_f4 = L('k-mik-f4', 'הכהנים והלוויים', 'מי עבד בבית ה
               "כך היה המקדש לא רק מקום של עבודה, אלא גם לב התורה של כל העם."])),
     S('s6', 'ברכת כוהנים', [1, 2],
       'Kohanim in white standing on the Temple steps with raised hands blessing a large crowd of men, women and '
-      'children who bow their heads quietly, golden sunlight from behind.', cast=['kohen'], move='out', fx='light',
+      'children in modest clothes, women in long dresses and head coverings standing in their own section, all bowing '
+      'their heads quietly, golden sunlight from behind.', cast=['kohen'], move='out', fx='light',
       art='👨 👩 👧 👦',
       pasuk=('יְבָרֶכְךָ ה\' וְיִשְׁמְרֶךָ', 'במדבר ו, כד'),
       say=sv(["בכל בוקר, הכהנים עמדו על המדרגות, הרימו ידיים, ובירכו את כל העם.",
