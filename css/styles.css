@@ -344,6 +344,8 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid var(--sun); ou
 .code { font-size: 28px; font-weight: 700; letter-spacing: .15em; font-variant-numeric: tabular-nums; }
 .or { text-align: center; color: var(--muted); }
 .sync-status { text-align: center; min-height: 1.5em; }
+.code-text { font-family: ui-monospace, Consolas, monospace; font-size: 13px; line-height: 1.4; resize: vertical; white-space: pre; text-align: left; }
+.form .steps { margin: 0; padding-inline-start: 20px; line-height: 1.6; }
 
 /* Reading bonus ("unseen") */
 .node.reading { border-radius: 20px; background: var(--sun); box-shadow: 0 6px 0 var(--sun-deep); }
