@@ -236,7 +236,7 @@ export async function renderSettings(root, nav) {
     section('📦 עוד',
       el('div', { class: 'row-btns' },
         el('button', { class: 'btn', type: 'button', onclick: () => nav('parent') }, '👨‍👩‍👧 אזור הורים'),
-        el('button', { class: 'btn', type: 'button', onclick: () => nav('sync') }, '🔄 סנכרון בין מכשירים')),
+        el('button', { class: 'btn', type: 'button', onclick: () => nav('sync') }, '💾 שמירה וסנכרון')),
       el('p', { class: 'muted' }, `גרסה ${APP_VERSION}`), updateCheck())));
 }
 

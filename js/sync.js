@@ -3,11 +3,20 @@
 // load the cloud copy is pulled in. A family code groups the devices; anyone
 // with the code shares the same learners.
 //
+// Where the data lives, chosen on first open and in settings:
+// - this browser only (no family code): IndexedDB, nothing leaves the device;
+// - the built-in Firebase (js/firebaseConfig.js) with a family code: only for
+//   codes the owner listed in allowed_families (see firestore.rules);
+// - the user's own Firebase project: its web config is pasted in the app and
+//   kept in localStorage, and they create or join a family code there.
+//
 // Best-effort by design: no config, no code or no network means the app just
 // keeps working from IndexedDB on this device.
 
 export const SYNC_STORES = ['profiles', 'progress', 'results', 'days', 'attempts'];
 const CODE_KEY = 'english_app_family_code';
+const CONFIG_KEY = 'english_app_firebase_config';
+const CHOSEN_KEY = 'english_app_storage_chosen';
 const ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'; // no 0/O/1/I
 const SDK = '10.13.2';
 
@@ -23,6 +32,47 @@ export function setFamilyCode(code) {
   try { code ? localStorage.setItem(CODE_KEY, code) : localStorage.removeItem(CODE_KEY); } catch { /* storage blocked */ }
 }
 
+// The user's own Firebase web config, or null for the built-in one.
+export function getCustomConfig() {
+  try { const c = JSON.parse(localStorage.getItem(CONFIG_KEY) || 'null'); return c && c.projectId ? c : null; } catch { return null; }
+}
+
+export function setCustomConfig(config) {
+  try { config ? localStorage.setItem(CONFIG_KEY, JSON.stringify(config)) : localStorage.removeItem(CONFIG_KEY); } catch { /* storage blocked */ }
+  initPromise = null;
+}
+
+// Where this device keeps its data: 'local' (this browser only), 'family'
+// (built-in Firebase with a family code) or 'own' (the user's own Firebase).
+export function storageMode() {
+  if (!getFamilyCode()) return 'local';
+  return getCustomConfig() ? 'own' : 'family';
+}
+
+// The first-open question is asked once per device.
+export function storageChosen() {
+  try { return !!localStorage.getItem(CHOSEN_KEY); } catch { return true; }
+}
+
+export function markStorageChosen() {
+  try { localStorage.setItem(CHOSEN_KEY, '1'); } catch { /* storage blocked */ }
+}
+
+// Reads the web config the Firebase console shows (Project settings > Your
+// apps), pasted as JSON or as the `const firebaseConfig = {...}` snippet.
+// Returns null when apiKey, projectId or appId is missing.
+export function parseFirebaseConfig(text) {
+  const keys = ['apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingSenderId', 'appId'];
+  const out = {};
+  for (const k of keys) {
+    const m = String(text || '').match(new RegExp(`["']?${k}["']?\\s*:\\s*["']([^"']+)["']`));
+    if (m) out[k] = m[1].trim();
+  }
+  if (!out.apiKey || !out.projectId || !out.appId) return null;
+  if (!/^[a-z0-9-]+$/.test(out.projectId)) return null;
+  return out;
+}
+
 export function newFamilyCode() {
   const bytes = new Uint8Array(8);
   crypto.getRandomValues(bytes);
@@ -33,27 +83,44 @@ export function normalizeCode(text) {
   return String(text || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
 }
 
-export async function syncConfigured() {
+export async function builtInConfig() {
   try {
     const { firebaseConfig } = await import('./firebaseConfig.js');
-    return !!firebaseConfig;
-  } catch { return false; }
+    return firebaseConfig || null;
+  } catch { return null; }
+}
+
+async function activeConfig() {
+  return getCustomConfig() || builtInConfig();
 }
 
 async function init() {
   if (initPromise) return initPromise;
   initPromise = (async () => {
-    const { firebaseConfig } = await import('./firebaseConfig.js');
-    if (!firebaseConfig) return null;
+    const config = await activeConfig();
+    if (!config) return null;
     const app = await import(`https://www.gstatic.com/firebasejs/${SDK}/firebase-app.js`);
     fs = await import(`https://www.gstatic.com/firebasejs/${SDK}/firebase-firestore.js`);
-    fdb = fs.getFirestore(app.initializeApp(firebaseConfig));
+    // One Firebase app per project, so switching projects needs no reload.
+    const name = `p-${config.projectId}`;
+    const fbApp = app.getApps().find((a) => a.name === name) || app.initializeApp(config, name);
+    fdb = fs.getFirestore(fbApp);
     return fdb;
   })().catch((err) => {
     console.warn('Sync disabled: Firebase failed to load', err);
     return null;
   });
   return initPromise;
+}
+
+// Fails (throws) when the project can't be reached or its rules refuse this
+// family code; used before a device joins or creates a family.
+export async function checkAccess() {
+  const code = getFamilyCode();
+  if (!code) throw new Error('no family code');
+  if (!(await init())) throw Object.assign(new Error('Firebase failed to load'), { code: 'unavailable' });
+  const col = fs.collection(fdb, 'families', code, 'profiles');
+  await fs.getDocs(fs.query(col, fs.limit(1)));
 }
 
 // Profile fields only the weekly review (tools/coach.py) sets.
@@ -90,7 +157,12 @@ const FULL_EVERY_MS = 24 * 3600 * 1000;
 const OVERLAP_MS = 3600 * 1000;
 
 function pullState(code) {
-  try { const s = JSON.parse(localStorage.getItem(SEEN_KEY) || '{}'); return s.code === code ? s : { code }; } catch { return { code }; }
+  // Keyed by code and project, so a switch of either starts with a full pull.
+  const project = getCustomConfig()?.projectId || '';
+  try {
+    const s = JSON.parse(localStorage.getItem(SEEN_KEY) || '{}');
+    return s.code === code && (s.project || '') === project ? s : { code, project };
+  } catch { return { code, project }; }
 }
 
 // Pulls every synced store and keeps the newer copy of each record. Returns

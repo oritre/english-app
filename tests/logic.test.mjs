@@ -861,3 +861,23 @@ test('focus track: pass marks, optional known groups, and the letters it covers'
     for (const e of lesson.exercises) assert.ok(!['translate_he_en', 'listen_type', 'type_translate'].includes(e.type), `${id}: no typing`);
   }
 });
+
+test('own Firebase config is read from the console snippet or JSON', async () => {
+  const { parseFirebaseConfig } = await import('../js/sync.js');
+  const snippet = `// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyTEST",
+  authDomain: "my-kids-1.firebaseapp.com",
+  projectId: "my-kids-1",
+  storageBucket: "my-kids-1.firebasestorage.app",
+  messagingSenderId: "123",
+  appId: "1:123:web:abc"
+};`;
+  const c = parseFirebaseConfig(snippet);
+  assert.equal(c.projectId, 'my-kids-1');
+  assert.equal(c.apiKey, 'AIzaSyTEST');
+  assert.equal(c.appId, '1:123:web:abc');
+  assert.deepEqual(parseFirebaseConfig(JSON.stringify(c)), c);
+  assert.equal(parseFirebaseConfig('apiKey: "x"'), null);
+  assert.equal(parseFirebaseConfig(''), null);
+});
