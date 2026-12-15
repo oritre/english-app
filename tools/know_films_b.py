@@ -519,7 +519,8 @@ mik_f4 = L('k-mik-f4', 'הכהנים והלוויים', 'מי עבד בבית ה
               "כך היה המקדש לא רק מקום של עבודה, אלא גם לב התורה של כל העם."])),
     S('s6', 'ברכת כוהנים', [1, 2],
       'Kohanim in white standing on the Temple steps with raised hands blessing a large crowd of men, women and '
-      'children who bow their heads quietly, golden sunlight from behind.', cast=['kohen'], move='out', fx='light',
+      'children in modest clothes, women in long dresses and head coverings standing in their own section, all bowing '
+      'their heads quietly, golden sunlight from behind.', cast=['kohen'], move='out', fx='light',
       art='👨 👩 👧 👦',
       pasuk=('יְבָרֶכְךָ ה\' וְיִשְׁמְרֶךָ', 'במדבר ו, כד'),
       say=sv(["בכל בוקר, הכהנים עמדו על המדרגות, הרימו ידיים, ובירכו את כל העם.",
@@ -1865,7 +1866,7 @@ jer_f6 = L('k-jer-f6', 'העיר במצור', 'תש"ח: שיירות, מים ב�
 
 jer_f7 = L('k-jer-f7', 'הר הבית בידינו – וירושלים היום', 'שחרור העיר בששת הימים, הכותל, והעיר שחוזרת להיבנות', [
     S('s1', 'ימי ההמתנה', [1, 2, 3],
-      'A crowded synagogue in Jerusalem in late May 1967: men, women in the balcony and children saying Tehillim from '
+      'A crowded synagogue in Jerusalem in late May 1967: men with kippot, women up in the ezrat nashim gallery in long modest dresses with sleeves and head coverings, and children saying Tehillim from '
       'small books with serious, hopeful faces, evening light through the windows.', move='in', fx='sunset',
       art='👴 👨 👩 👦',
       say=sv(["עברו תשע עשרה שנה. ובשנת תשכ\"ז, ישראל שוב הייתה בסכנה גדולה.",
