@@ -11,7 +11,8 @@ import { renderSettings } from './screens/settings.js';
 import { renderTalk, leaveTalk } from './screens/talk.js';
 import { renderParent, renderParentKid } from './screens/parent.js';
 import { renderVideos } from './screens/videos.js';
-import { getProfile, setCurrentProfile } from './progress.js';
+import { getProfile, setCurrentProfile, listProfiles } from './progress.js';
+import { getFamilyCode, storageChosen } from './sync.js';
 import { el } from './util.js';
 import { endSession } from './activity.js';
 
@@ -39,7 +40,12 @@ const root = document.getElementById('app');
 
 async function home() {
   const p = await getProfile();
-  if (!p) { setCurrentProfile(null); return 'profiles'; }
+  if (!p) {
+    setCurrentProfile(null);
+    // A new device (no learners, no family code) first picks where its data lives.
+    if (!getFamilyCode() && !storageChosen() && (await listProfiles()).length === 0) return { r: 'sync', params: { first: true } };
+    return 'profiles';
+  }
   return p.start_choice ? 'path' : 'startChoice';
 }
 
@@ -49,8 +55,8 @@ const tabs = el('nav', { class: 'tab-bar', hidden: true },
   el('button', { class: 'tab', type: 'button', 'data-tab': 'settings', onclick: () => nav('settings') }, el('span', { class: 'tab-icon' }, '⚙️'), 'הגדרות'));
 document.body.append(tabs);
 
-function showTabs(r) {
-  tabs.hidden = NO_TABS.has(r);
+function showTabs(r, bare) {
+  tabs.hidden = bare || NO_TABS.has(r);
   document.body.classList.toggle('has-tabs', !tabs.hidden);
   tabs.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-current', String(t.dataset.tab === (r === 'settings' ? 'settings' : r === 'path' || r === 'profiles' ? 'home' : ''))));
 }
@@ -61,13 +67,15 @@ let updateReady = false;
 function nav(route, params = {}) {
   window.scrollTo(0, 0);
   Promise.resolve(route === 'back' ? home() : route)
-    .then((r) => {
+    .then((target) => {
+      const r = typeof target === 'string' ? target : target.r;
+      if (typeof target !== 'string') params = target.params;
       // A new version waiting from earlier loads as soon as the learner leaves a lesson.
       if (updateReady && !NO_TABS.has(r)) { location.reload(); return null; }
       if (screen === 'talk') leaveTalk();
       endSession();
       screen = r;
-      showTabs(r);
+      showTabs(r, r === 'sync' && !!params.first);
       return routes[r](root, nav, params);
     })
     .catch((err) => {

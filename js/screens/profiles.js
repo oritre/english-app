@@ -22,7 +22,7 @@ export async function renderProfiles(root, nav) {
       el('button', { class: 'profile-card add', type: 'button', onclick: () => nav('profileCreate') },
         el('span', { class: 'avatar' }, '+'), el('span', { class: 'profile-name' }, 'לומד חדש'))),
     el('button', { class: 'retest', type: 'button', onclick: () => nav('parent') }, '👨‍👩‍👧 אזור הורים: זמן, איכות ויעדים'),
-    el('button', { class: 'retest', type: 'button', onclick: () => nav('sync') }, '🔄 סנכרון בין מכשירים'),
+    el('button', { class: 'retest', type: 'button', onclick: () => nav('sync') }, '💾 שמירה וסנכרון'),
     el('p', { class: 'app-version' }, `גרסה ${APP_VERSION}`)));
 }
 
@@ -62,7 +62,7 @@ export function renderProfileCreate(root, nav, { first } = {}) {
     el('div', { class: 'field-label' }, 'בחרו דמות'), el('div', { class: 'avatar-grid' }, avatarBtns),
     el('div', { class: 'field-label' }, 'יעד יומי'), el('div', { class: 'goal-grid' }, goalBtns),
     save,
-    first ? el('button', { class: 'link-btn', type: 'button', onclick: () => nav('sync') }, 'כבר לומדים במכשיר אחר? חיבור עם קוד משפחה') : null));
+    first ? el('button', { class: 'link-btn', type: 'button', onclick: () => nav('sync') }, 'שמירה וסנכרון בין מכשירים') : null));
   name.focus();
 }
 
