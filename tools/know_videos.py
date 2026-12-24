@@ -1017,5 +1017,12 @@ for _course, _lessons in _PARTS:
             _have.append(_lesson)
         else:
             _have[_at] = _lesson
+# Videos hidden by ori's values rule: the lesson, its quiz and its download are
+# left out of the app. To bring one back, delete its line here and rebuild.
+HIDDEN = {
+    'k-spa-v4': 'ori 2026-12-24: the video teaches that the planets formed billions of years ago',
+}
+for _course in VIDEOS:
+    VIDEOS[_course] = [l for l in VIDEOS[_course] if l[0] not in HIDDEN]
 for _lessons in VIDEOS.values():
     _lessons.sort(key=lambda l: int(l[0].rsplit('-v', 1)[1]))
