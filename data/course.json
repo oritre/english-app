@@ -137,6 +137,7 @@
   "abc-bd2": "b ו־d בתוך מילים",
   "abc-pq": "ארבע התאומות: b d p q",
   "abc-q4": "⭐ בוחן התאומות",
+  "abc-alike": "אותיות שמתבלבלות: n h m r, u v, t i f, g c k",
   "abc-order": "כל האותיות לפי הסדר",
   "abc-final": "🏆 מבחן האלופים",
   "x1": "אנסין: טיול לילה במדבר",
@@ -256,6 +257,7 @@
      "title_he": "אלופי האותיות",
      "title_en": "A to Z",
      "lessons": [
+      "abc-alike",
       "abc-order",
       "abc-final"
      ]
@@ -276,6 +278,7 @@
     "abc-bd2": 90,
     "abc-pq": 90,
     "abc-q4": 95,
+    "abc-alike": 90,
     "abc-order": 80,
     "abc-final": 95
    },
