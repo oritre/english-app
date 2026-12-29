@@ -53,7 +53,7 @@ against its pass mark. Plan modules are hidden while the focus is on.
 General knowledge ("ידע כללי", data/know.json, lessons k-*) works the same way:
 a narrated cartoon, then a short quiz; know_plan has the same shape as think_plan.
 """
-import collections, datetime, glob, json, os, sys, urllib.request
+import collections, datetime, glob, json, os, sys, time, urllib.error, urllib.request
 
 API_KEY = 'AIzaSyA3dpj8qdE8UcQ8MooMoC2waaeOOrTzch4'
 BASE = 'https://firestore.googleapis.com/v1/projects/english-app-94b40/databases/(default)/documents/families'
@@ -80,14 +80,35 @@ def enc(x):
     return {'mapValue': {'fields': {k: enc(v) for k, v in x.items()}}}
 
 
+def get_json(req, tries=5):
+    """One page. Firestore sometimes answers 429 for a moment: wait and ask for the same page again."""
+    for n in range(tries):
+        try:
+            return json.load(urllib.request.urlopen(req))
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or n == tries - 1:
+                print(e.read().decode('utf-8', 'replace')[:500], file=sys.stderr)
+                raise
+            time.sleep(2 ** (n + 1))
+
+
 def fetch(code, store):
     out, token = [], ''
     while True:
         url = f'{BASE}/{code}/{store}?pageSize=300&key={API_KEY}' + (f'&pageToken={token}' if token else '')
-        d = json.load(urllib.request.urlopen(url))
+        d = get_json(url)
         out += [{k: val(v) for k, v in doc.get('fields', {}).items()} for doc in d.get('documents', [])]
         token = d.get('nextPageToken')
         if not token: return out
+
+
+def fetch_since(code, store, since):
+    """Only the records dated `since` or later. Every record read counts toward Firestore's free 50,000 a day."""
+    query = {'from': [{'collectionId': store}],
+             'where': {'fieldFilter': {'field': {'fieldPath': 'date'}, 'op': 'GREATER_THAN_OR_EQUAL', 'value': enc(since)}}}
+    req = urllib.request.Request(f'{BASE}/{code}:runQuery?key={API_KEY}', data=json.dumps({'structuredQuery': query}).encode(),
+                                 headers={'Content-Type': 'application/json'})
+    return [{k: val(v) for k, v in row['document'].get('fields', {}).items()} for row in get_json(req) if 'document' in row]
 
 
 def lessons():
@@ -165,8 +186,10 @@ def focus_progress(p, progress):
 
 def summary(code, days):
     profiles = fetch(code, 'profiles')
-    attempts = fetch(code, 'attempts')
-    results = fetch(code, 'results')
+    # The logs grow all the time, so read only the last 4 weeks of them (or more, if asked for).
+    log_since = (datetime.date.today() - datetime.timedelta(days=max(28, days))).isoformat()
+    attempts = fetch_since(code, 'attempts', log_since)
+    results = fetch_since(code, 'results', log_since)
     progress = fetch(code, 'progress')
     _, titles = lessons()
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
@@ -225,7 +248,7 @@ def summary(code, days):
             # Spoken lessons with the AI tutor: what was said, to find recurring speaking mistakes.
             'talks_week': [{'date': a.get('date'), 'topic': a.get('topic'), 'sec': round((a.get('ms') or 0) / 1000),
                             'transcript': a.get('transcript')} for a in sorted(talks, key=lambda a: a.get('at') or 0)],
-            'attempts_total': len(mine), 'attempts_week': len(week),
+            'attempts_4w': len(mine), 'attempts_week': len(week),
             # Active minutes (taps, video or talk in the last 45 s) per tab, and minutes the screen was just open.
             # app version per device session (v74+); an old number means that device is not updating
             'app_versions_week': sorted({str(a.get('v')) for a in sessions if a.get('v')}),
@@ -239,7 +262,7 @@ def summary(code, days):
             'coach_done_week': len(coach_done),
             'accuracy_by_type_week': {t: f'{c}/{n}' for t, (n, c) in by_type.items()},
             'by_hour_week': {h: f'{c}/{n}' for h, (n, c) in sorted(hours.items())},
-            'top_mistakes_all_time': [{'exercise_id': e, 'expected': x, 'given': g, 'times': n} for (e, x, g), n in wrong.most_common(25)],
+            'top_mistakes_4w': [{'exercise_id': e, 'expected': x, 'given': g, 'times': n} for (e, x, g), n in wrong.most_common(25)],
             'hesitations_week': [{'expected': x, 'also_tapped': v, 'times': n} for (x, v), n in hesit.most_common(15)],
             'slowest_week': sorted(({'exercise_id': a.get('exercise_id'), 'sec': round((a.get('ms') or 0) / 1000), 'outcome': a.get('outcome')} for a in week), key=lambda r: -r['sec'])[:8],
         })
