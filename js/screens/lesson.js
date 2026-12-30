@@ -21,8 +21,10 @@ import { roundNow, isLocked } from '../rotation.js';
 import { isGuess } from '../insights.js';
 import { guessyRound, GUESS_STOP } from '../learnRules.js';
 
+const MAX_MISSES = 3;
+
 // Runs one lesson: every exercise once, wrong ones re-queued at the end until
-// answered right. Progress bar counts first-time-right plus fixed mistakes.
+// answered right, or until MAX_MISSES misses. Progress bar counts first-time-right plus fixed mistakes.
 const answerIsHebrew = (ex) => ex.type === 'translate_en_he' || (ex.type === 'listen_translate' && ex.lang === 'en')
   || (ex.type === 'read' && /[\u0590-\u05FF]/.test(ex.answer));
 
@@ -62,6 +64,15 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
   const lead = lesson.shuffle ? exercises.findIndex((e) => e.type !== 'teach') : 0;
   const queue = lesson.shuffle && lead >= 0 ? [...exercises.slice(0, lead), ...shuffle(exercises.slice(lead))] : exercises.slice();
   const mistakes = new Set();
+  // A missed exercise comes back at the end of the round, but not forever: a kid
+  // stuck on one question has already seen its answer, so after MAX_MISSES misses the round goes on.
+  const misses = new Map();
+  const again = (ex) => {
+    const n = (misses.get(ex.id) || 0) + 1;
+    misses.set(ex.id, n);
+    if (n < MAX_MISSES) queue.push(ex);
+    else solved++;
+  };
   let total = exercises.length;
   let solved = 0;
   const started = Date.now();
@@ -247,7 +258,7 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
         if (right) { showFeedback(ex, retried ? 'correct-after-tries' : 'correct', api.expectedText()); return; }
         mistakes.add(ex.id);
         // One more go before the answer is shown: the exercise stays as it is, so the learner can fix it.
-        const reveal = () => { queue.push(ex); body.classList.add('revealed'); api.reveal?.(); showFeedback(ex, 'wrong', api.expectedText()); };
+        const reveal = () => { again(ex); body.classList.add('revealed'); api.reveal?.(); showFeedback(ex, 'wrong', api.expectedText()); };
         if (!retried) {
           retried = true;
           showRetry(ex, () => {
@@ -264,7 +275,7 @@ export async function renderLesson(root, nav, { lessonId, module = 0 }) {
       log(result === 'wrong' ? 'wrong' : result === 'typo' ? 'typo' : 'correct', given);
       if (result === 'wrong') {
         mistakes.add(ex.id);
-        queue.push(ex);
+        again(ex);
       }
       const englishOut = ex.type === 'translate_en_he' ? ex.prompt
         : ex.type === 'listen_translate' ? (ex.lang === 'en' ? ex.audio_text : expected)
