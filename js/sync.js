@@ -148,13 +148,31 @@ export async function mirrorWrite(storeName, record) {
   }
 }
 
-// Firestore's free plan allows 50,000 reads a day, and every record fetched is
-// a read. So a device fetches everything once a day, and in between only the
-// records changed since the newest one it has seen (with an hour of overlap,
-// since each device stamps updated_at with its own clock).
+// Firestore's free plan allows 50,000 reads a day for the whole family, and
+// every record fetched is a read. So in between the daily checks a device asks
+// only for records changed since the newest one it has seen (with an hour of
+// overlap, since each device stamps updated_at with its own clock). Once a day it
+// re-reads the small stores in full, but of the logs, which keep growing, only
+// the last week; the logs are read in full once a month.
 const SEEN_KEY = 'english_app_pull_seen';
-const FULL_EVERY_MS = 24 * 3600 * 1000;
+const DAY_MS = 24 * 3600 * 1000;
 const OVERLAP_MS = 3600 * 1000;
+const LOG_STORES = ['attempts', 'results'];
+const LOG_WINDOW_MS = 7 * DAY_MS;
+const LOG_FULL_EVERY_MS = 30 * DAY_MS;
+
+// How to pull one store now: since = 0 means everything. `daily` and `whole`
+// say which stamps to set once the pull has succeeded.
+export function planPull(state, name, now) {
+  // Before v85 one stamp, state.full, covered all the stores.
+  const whole = state.whole?.[name] || state.full || 0;
+  const daily = state.daily?.[name] || state.full || 0;
+  const seen = state[name] || 0;
+  const log = LOG_STORES.includes(name);
+  if (!whole || !seen || now - whole > (log ? LOG_FULL_EVERY_MS : DAY_MS)) return { since: 0, daily: true, whole: true };
+  if (now - daily > DAY_MS) return { since: Math.min(seen, now - LOG_WINDOW_MS), daily: true, whole: false };
+  return { since: seen - OVERLAP_MS, daily: false, whole: false };
+}
 
 function pullState(code) {
   // Keyed by code and project, so a switch of either starts with a full pull.
@@ -172,12 +190,12 @@ export async function pullAll(store) {
   if (!code) return null;
   if (!(await init())) return null;
   const state = pullState(code);
-  const full = !state.full || Date.now() - state.full > FULL_EVERY_MS;
   let changed = 0;
   for (const name of SYNC_STORES) {
     const col = fs.collection(fdb, 'families', code, name);
-    const since = !full && state[name] ? state[name] - OVERLAP_MS : 0;
-    const snap = await fs.getDocs(since ? fs.query(col, fs.where('updated_at', '>=', since)) : col);
+    const now = Date.now();
+    const plan = planPull(state, name, now);
+    const snap = await fs.getDocs(plan.since ? fs.query(col, fs.where('updated_at', '>=', plan.since)) : col);
     for (const d of snap.docs) {
       const remote = d.data();
       state[name] = Math.max(state[name] || 0, remote.updated_at || 0);
@@ -192,9 +210,11 @@ export async function pullAll(store) {
         changed++;
       }
     }
+    if (plan.whole) state.whole = { ...state.whole, [name]: now };
+    if (plan.daily) state.daily = { ...state.daily, [name]: now };
+    // Saved after each store, so a pull that stops midway goes on from here next time.
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(state)); } catch { /* storage blocked */ }
   }
-  if (full) state.full = Date.now();
-  try { localStorage.setItem(SEEN_KEY, JSON.stringify(state)); } catch { /* storage blocked */ }
   return changed;
 }
 

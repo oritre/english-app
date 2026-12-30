@@ -881,3 +881,26 @@ const firebaseConfig = {
   assert.equal(parseFirebaseConfig('apiKey: "x"'), null);
   assert.equal(parseFirebaseConfig(''), null);
 });
+
+test('sync: the logs are read in full once a month, a week back each day, and in between only what changed', async () => {
+  const { planPull } = await import('../js/sync.js');
+  const DAY = 24 * 3600 * 1000, HOUR = 3600 * 1000, now = 1000 * DAY;
+  // A new device reads everything.
+  assert.equal(planPull({}, 'attempts', now).since, 0);
+  // An empty store has no newest record to go by.
+  assert.equal(planPull({ full: now - HOUR }, 'results', now).since, 0);
+  // Two hours after a check: from the newest record, with an hour of overlap.
+  const recent = { attempts: now - 3 * HOUR, whole: { attempts: now - 5 * DAY }, daily: { attempts: now - 2 * HOUR } };
+  assert.deepEqual(planPull(recent, 'attempts', now), { since: now - 4 * HOUR, daily: false, whole: false });
+  // A day later: a week back, not the whole log.
+  const daily = { ...recent, daily: { attempts: now - 25 * HOUR } };
+  assert.deepEqual(planPull(daily, 'attempts', now), { since: now - 7 * DAY, daily: true, whole: false });
+  // A device away for two weeks starts from what it last saw.
+  const away = { attempts: now - 14 * DAY, whole: { attempts: now - 20 * DAY }, daily: { attempts: now - 14 * DAY } };
+  assert.equal(planPull(away, 'attempts', now).since, now - 14 * DAY);
+  // After a month, everything again.
+  assert.equal(planPull({ ...recent, whole: { attempts: now - 31 * DAY } }, 'attempts', now).since, 0);
+  // Small stores are read in full every day; the stamp from before v85 still counts.
+  assert.equal(planPull({ full: now - 25 * HOUR, profiles: now - 2 * DAY }, 'profiles', now).since, 0);
+  assert.equal(planPull({ full: now - 25 * HOUR, attempts: now - 2 * DAY }, 'attempts', now).since, now - 7 * DAY);
+});
